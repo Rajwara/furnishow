@@ -86,6 +86,42 @@ function furnishow_move_breadcrumb() {
 add_action( 'wp', 'furnishow_move_breadcrumb' );
 
 /*
+ * Shop toolbar.
+ */
+
+/**
+ * Open the toolbar with the current category and the number of products.
+ */
+function furnishow_shop_toolbar_start() {
+	global $wp_query;
+
+	printf(
+		'<div class="shop-toolbar"><a class="shop-toolbar__title" href="%1$s">%2$s</a><p class="shop-toolbar__count">%3$s</p>',
+		esc_url( is_product_category() ? get_term_link( get_queried_object() ) : wc_get_page_permalink( 'shop' ) ),
+		esc_html( is_shop() && ! is_search() ? __( 'All Products', 'furnishow' ) : woocommerce_page_title( false ) ),
+		/* translators: %d: number of products. */
+		esc_html( sprintf( _n( '%d product', '%d products', $wp_query->found_posts, 'furnishow' ), $wp_query->found_posts ) )
+	);
+
+	echo '<div class="shop-toolbar__grid" data-shop-grid role="group" aria-label="' . esc_attr__( 'Products per row', 'furnishow' ) . '">';
+	foreach ( array( 6, 5, 4 ) as $columns ) {
+		printf( '<button type="button" value="%1$d" aria-pressed="%2$s" aria-label="%1$d">%3$s</button>', (int) $columns, wc_get_loop_prop( 'columns' ) === $columns ? 'true' : 'false', str_repeat( '<i></i>', $columns - 2 ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed markup.
+	}
+	echo '</div>';
+}
+
+/**
+ * Close the toolbar.
+ */
+function furnishow_shop_toolbar_end() {
+	echo '</div>';
+}
+
+remove_action( 'woocommerce_before_shop_loop', 'woocommerce_result_count', 20 );
+add_action( 'woocommerce_before_shop_loop', 'furnishow_shop_toolbar_start', 20 );
+add_action( 'woocommerce_before_shop_loop', 'furnishow_shop_toolbar_end', 40 );
+
+/*
  * Product cards.
  */
 
@@ -378,12 +414,33 @@ function furnishow_category_image_url( $term_id ) {
 			);
 			$image_id = $ids ? (int) get_post_thumbnail_id( $ids[0] ) : 0;
 		}
-		$url = $image_id ? (string) wp_get_attachment_image_url( $image_id, 'woocommerce_thumbnail' ) : '';
+		$url = $image_id ? (string) wp_get_attachment_image_url( $image_id, 'medium_large' ) : '';
 		set_transient( $cache_key, $url, DAY_IN_SECONDS );
 	}
 
 	return $url;
 }
+
+/**
+ * Forget the stored picture when a category changes.
+ *
+ * @param int $term_id Category ID.
+ */
+function furnishow_forget_category_image( $term_id ) {
+	delete_transient( 'furnishow_cat_image_' . $term_id );
+}
+add_action( 'edited_product_cat', 'furnishow_forget_category_image' );
+
+/**
+ * Forget the stored pictures of a product's categories when the product changes.
+ *
+ * @param int $product_id Product ID.
+ */
+function furnishow_forget_product_category_images( $product_id ) {
+	array_map( 'furnishow_forget_category_image', wc_get_product_term_ids( $product_id, 'product_cat' ) );
+}
+add_action( 'woocommerce_update_product', 'furnishow_forget_product_category_images' );
+add_action( 'woocommerce_new_product', 'furnishow_forget_product_category_images' );
 
 /**
  * Give category links in the main menu a picture for the dropdown preview.

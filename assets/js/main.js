@@ -39,19 +39,36 @@
 			const preview = document.createElement( 'li' );
 			const image = new Image();
 			const title = document.createElement( 'p' );
+			const explore = document.createElement( 'a' );
 			preview.className = 'menu-preview';
+			explore.className = 'menu-preview__link';
+			explore.textContent = window.furnishow.explore;
+			explore.tabIndex = -1;
 			preview.setAttribute( 'aria-hidden', 'true' );
-			preview.append( image, title );
+			preview.append( image, title, explore );
+			// The panel repeats the name of the menu item as its heading.
+			const heading = document.createElement( 'li' );
+			heading.className = 'menu-heading';
+			heading.setAttribute( 'aria-hidden', 'true' );
+			heading.textContent = menu.previousElementSibling.textContent;
+			menu.prepend( heading );
 			menu.append( preview );
 			menu.classList.add( 'has-preview' );
 
 			const show = ( link ) => {
 				image.src = link.dataset.image;
 				title.textContent = link.textContent;
+				explore.href = link.href;
 				links.forEach( ( item ) => item.classList.toggle( 'is-active', item === link ) );
 			};
+			// Wait a moment, so that crossing other links on the way to the picture does not change it.
+			let timer = 0;
 			links.forEach( ( link ) => {
-				link.addEventListener( 'mouseenter', () => show( link ) );
+				link.addEventListener( 'mouseenter', () => {
+					clearTimeout( timer );
+					timer = setTimeout( show, 90, link );
+				} );
+				link.addEventListener( 'mouseleave', () => clearTimeout( timer ) );
 				link.addEventListener( 'focus', () => show( link ) );
 			} );
 			// Load the first picture only when the menu is used.
@@ -247,6 +264,28 @@
 	} ), { rootMargin: '0px 0px -8% 0px' } );
 	all( '[data-animate]' ).forEach( ( element ) => animationObserver.observe( element ) );
 
+	/* Shop: number of columns, remembered in the browser */
+
+	const grid = document.querySelector( '[data-shop-grid]' );
+	if ( grid ) {
+		const list = document.querySelector( '.site-main--shop ul.products' );
+		const setColumns = ( columns ) => {
+			list?.style.setProperty( '--desktop-columns', columns );
+			all( 'button', grid ).forEach( ( button ) => button.setAttribute( 'aria-pressed', String( button.value === columns ) ) );
+		};
+		grid.addEventListener( 'click', ( event ) => {
+			const button = event.target.closest( 'button' );
+			if ( button ) {
+				setColumns( button.value );
+				localStorage.setItem( 'furnishowColumns', button.value );
+			}
+		} );
+		const saved = localStorage.getItem( 'furnishowColumns' );
+		if ( saved ) {
+			setColumns( saved );
+		}
+	}
+
 	/* Countdown */
 
 	all( '[data-countdown]' ).forEach( ( element ) => {
@@ -277,7 +316,7 @@
 			const response = await fetch( form.getAttribute( 'action' ), { method: 'POST', body: new FormData( form ) } );
 			result = await response.json();
 		} catch ( error ) {
-			result = { success: false, data: 'Your message could not be sent. Please try again.' };
+			result = { success: false, data: window.furnishow.error };
 		}
 		button.disabled = false;
 		status.textContent = result.data;

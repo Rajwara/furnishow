@@ -8,6 +8,10 @@
 defined( 'ABSPATH' ) || exit;
 
 $furnishow_whatsapp = furnishow_whatsapp_url();
+$furnishow_columns  = array(
+	array( furnishow_setting( 'footer_title1' ), furnishow_setting( 'footer_links' ) ),
+	array( furnishow_setting( 'footer_title2' ), furnishow_setting( 'footer_links2' ) ),
+);
 ?>
 <footer class="site-footer">
 	<div class="container site-footer__columns">
@@ -22,17 +26,11 @@ $furnishow_whatsapp = furnishow_whatsapp_url();
 			</dl>
 		</div>
 
-		<?php
-		$furnishow_columns = array(
-			'footer_links'  => __( 'Quick Links', 'furnishow' ),
-			'footer_links2' => __( 'Collection', 'furnishow' ),
-		);
-		foreach ( $furnishow_columns as $furnishow_key => $furnishow_title ) :
-			?>
+		<?php foreach ( $furnishow_columns as list( $furnishow_title, $furnishow_links ) ) : ?>
 			<nav aria-label="<?php echo esc_attr( $furnishow_title ); ?>">
 				<h2><?php echo esc_html( $furnishow_title ); ?></h2>
 				<ul>
-					<?php foreach ( furnishow_setting( $furnishow_key ) as $furnishow_link ) : ?>
+					<?php foreach ( $furnishow_links as $furnishow_link ) : ?>
 						<li><a href="<?php echo esc_url( furnishow_url( $furnishow_link['url'] ) ); ?>"><?php echo esc_html( $furnishow_link['label'] ); ?></a></li>
 					<?php endforeach; ?>
 				</ul>
@@ -40,7 +38,7 @@ $furnishow_whatsapp = furnishow_whatsapp_url();
 		<?php endforeach; ?>
 
 		<div>
-			<h2><?php esc_html_e( 'Newsletter', 'furnishow' ); ?></h2>
+			<h2><?php echo esc_html( furnishow_setting( 'newsletter_title' ) ); ?></h2>
 			<p><?php echo esc_html( furnishow_setting( 'newsletter_text' ) ); ?></p>
 			<div class="newsletter"><?php get_template_part( 'template-parts/newsletter' ); ?></div>
 			<?php furnishow_social_links(); ?>

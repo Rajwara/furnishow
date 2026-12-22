@@ -217,14 +217,74 @@ ul.products li.product :is(.wcboost-wishlist-button, .wcboost-products-compare-b
 	padding-inline: 40px;
 }
 
-.woocommerce .woocommerce-result-count,
-.woocommerce .woocommerce-ordering {
-	margin: 32px 0;
+.shop-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 26px;
+	margin-block: 32px 40px;
+	padding-block-end: 24px;
+	border-block-end: 1px solid var(--border);
 	font-size: 13px;
+}
+
+.shop-toolbar__title {
+	margin-inline-end: auto;
+	border-block-end: 2px solid currentcolor;
+	color: var(--ink);
+	font-size: 15px;
+}
+
+.woocommerce .shop-toolbar .woocommerce-ordering {
+	order: 1;
+	margin: 0;
 }
 
 .woocommerce .woocommerce-ordering select {
 	padding: 6px 10px;
+	font-size: 13px;
+}
+
+.shop-toolbar__grid {
+	display: none;
+	order: 2;
+	gap: 6px;
+	padding-inline-start: 24px;
+	border-inline-start: 1px solid var(--border);
+}
+
+.shop-toolbar__grid button {
+	display: flex;
+	flex-wrap: wrap;
+	place-content: center;
+	gap: 2px;
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: #b5b5bb;
+	cursor: pointer;
+}
+
+.shop-toolbar__grid :is(button:hover, [aria-pressed="true"]) {
+	color: var(--ink);
+}
+
+.shop-toolbar__grid i {
+	width: 4px;
+	height: 12px;
+	background: currentcolor;
+}
+
+@media (min-width: 1024px) {
+	.shop-toolbar__grid {
+		display: flex;
+	}
+
+	.site-main--shop > .container > ul.products {
+		grid-template-columns: repeat(var(--desktop-columns, var(--columns, 5)), minmax(0, 1fr)) !important;
+	}
 }
 
 .woocommerce nav.woocommerce-pagination ul,
@@ -367,6 +427,121 @@ ul.products li.product :is(.wcboost-wishlist-button, .wcboost-products-compare-b
 
 /* A site snippet may already print its own enquiry button. */
 .summary:has(.fs-enquire-wrap) .product-enquire {
+	display: none;
+}
+
+/* WooCommerce sets height: auto on every image of its pages. */
+.woocommerce-page img.page-banner__image {
+	height: 100%;
+}
+
+/* 3D model: the first tile of the gallery, and the full screen view */
+
+.product-3d {
+	position: relative;
+	order: -1;
+	background: #f2f2f2;
+	aspect-ratio: 937 / 1113;
+}
+
+.product-3d model-viewer {
+	--progress-bar-height: 0;
+
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
+.woocommerce div.product .product-3d .button {
+	position: absolute;
+	inset-block-end: 24px;
+	inset-inline-start: 50%;
+	translate: -50% 0;
+}
+
+.model-dialog {
+	padding: 0;
+	background: #f2f0ec;
+}
+
+.model-dialog model-viewer {
+	width: 100%;
+	height: 100%;
+}
+
+.model-dialog .icon-button {
+	position: absolute;
+	z-index: 1;
+	inset-block-start: 20px;
+	inset-inline-end: 20px;
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	background: var(--ink);
+	color: #fff;
+}
+
+.model-dialog p {
+	position: absolute;
+	inset-block-end: 24px;
+	inset-inline: 0;
+	font-size: 13px;
+	text-align: center;
+	pointer-events: none;
+}
+
+/* Detail tabs */
+
+.product-details {
+	margin-block: 30px 10px;
+	border-block-start: 1px solid #c9c4bd;
+	text-align: start;
+}
+
+.product-details details {
+	border-block-end: 1px solid #c9c4bd;
+}
+
+.product-details summary {
+	display: flex;
+	justify-content: space-between;
+	padding-block: 20px;
+	color: #8d7049;
+	font-size: 18px;
+	line-height: 1.3;
+	list-style: none;
+	cursor: pointer;
+}
+
+.product-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.product-details summary::after {
+	content: "+";
+	color: var(--ink);
+	font-size: 26px;
+	line-height: 22px;
+}
+
+.product-details [open] > summary::after {
+	content: "\2212";
+}
+
+.product-details div {
+	padding-block-end: 22px;
+	color: #3a3a3a;
+	font-size: 15px;
+	line-height: 1.75;
+}
+
+.product-details p + p {
+	margin-block-start: 10px;
+}
+
+/* While the site's old snippets are active, theirs are shown and not both. */
+.woocommerce-product-gallery:has(.fs-3d-slide) .product-3d,
+.summary:has(.fs-details) .product-details {
 	display: none;
 }
 

@@ -30,10 +30,12 @@ function furnishow_settings_groups() {
 			'pinterest'     => furnishow_field( 'url', 'Pinterest', 'https://www.pinterest.com/furnishow/' ),
 		),
 		__( 'Footer', 'furnishow' )           => array(
+			'footer_logo'      => furnishow_field( 'image', __( 'Logo (empty = the white Furnishow logo)', 'furnishow' ) ),
 			'footer_text'      => furnishow_field( 'textarea', __( 'About text', 'furnishow' ), 'Quality furniture designed to transform your living spaces with timeless style, comfort, and exceptional craftsmanship.' ),
+			'footer_title1'    => furnishow_field( 'text', __( 'Title of the second column', 'furnishow' ), 'Quick Links' ),
 			'footer_links'     => furnishow_field(
 				'repeater',
-				__( 'Quick Links', 'furnishow' ),
+				__( 'Links of the second column', 'furnishow' ),
 				array(
 					array(
 						'label' => 'About Us',
@@ -54,9 +56,10 @@ function furnishow_settings_groups() {
 				),
 				array( 'fields' => $links )
 			),
+			'footer_title2'    => furnishow_field( 'text', __( 'Title of the third column', 'furnishow' ), 'Collection' ),
 			'footer_links2'    => furnishow_field(
 				'repeater',
-				__( 'Collection', 'furnishow' ),
+				__( 'Links of the third column', 'furnishow' ),
 				array(
 					array(
 						'label' => 'Sofa Sets',
@@ -77,6 +80,7 @@ function furnishow_settings_groups() {
 				),
 				array( 'fields' => $links )
 			),
+			'newsletter_title' => furnishow_field( 'text', __( 'Newsletter title', 'furnishow' ), 'Newsletter' ),
 			'newsletter_text'  => furnishow_field( 'text', __( 'Newsletter text', 'furnishow' ), 'Discover new arrivals, trends, and exclusive offers.' ),
 			'newsletter_form'  => furnishow_field( 'text', __( 'Newsletter form shortcode (optional)', 'furnishow' ), '', array( 'help' => __( 'Empty = the Mailchimp for WordPress form when that plugin is active, otherwise a built-in form that saves emails under Enquiries.', 'furnishow' ) ) ),
 			'copyright'        => furnishow_field( 'text', __( 'Copyright line', 'furnishow' ), 'Furnishow. All Rights Reserved. Designed by' ),

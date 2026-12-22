@@ -3,7 +3,7 @@
  * Small field engine shared by page sections and theme settings.
  *
  * A schema is an array of key => field. A field has a type, a label and a default.
- * Types: text, textarea, url, number, date, checkbox, select, image, video, product, repeater.
+ * Types: text, textarea, url, number, date, checkbox, select, image, video, model, product, repeater.
  *
  * @package Furnishow
  */
@@ -76,6 +76,7 @@ function furnishow_sanitize_fields( $schema, $raw ) {
 				break;
 			case 'url':
 			case 'video':
+			case 'model':
 				$clean[ $key ] = sanitize_url( trim( $value ), array( 'http', 'https', 'tel', 'mailto' ) );
 				break;
 			case 'number':
@@ -206,12 +207,14 @@ function furnishow_render_field( $field, $value, $name ) {
 			break;
 
 		case 'video':
+		case 'model':
 			printf(
-				'<div class="fsf-media"><input type="text" id="%1$s" name="%2$s" value="%3$s"><button type="button" class="button fsf-pick" data-kind="video">%4$s</button></div>',
+				'<div class="fsf-media"><input type="text" id="%1$s" name="%2$s" value="%3$s"><button type="button" class="button fsf-pick" data-kind="%4$s">%5$s</button></div>',
 				esc_attr( $id ),
 				esc_attr( $name ),
 				esc_attr( $value ),
-				esc_html__( 'Choose video', 'furnishow' )
+				esc_attr( $type ),
+				'video' === $type ? esc_html__( 'Choose video', 'furnishow' ) : esc_html__( 'Choose 3D model', 'furnishow' )
 			);
 			break;
 

@@ -41,6 +41,15 @@ function furnishow_enqueue_assets() {
 		)
 	);
 
+	wp_localize_script(
+		'furnishow-main',
+		'furnishow',
+		array(
+			'explore' => __( 'Explore now', 'furnishow' ),
+			'error'   => __( 'Your message could not be sent. Please try again.', 'furnishow' ),
+		)
+	);
+
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );
 	}

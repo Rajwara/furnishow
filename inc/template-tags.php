@@ -149,10 +149,15 @@ function furnishow_site_brand( $light = false ) {
 		return;
 	}
 
+	$src = $light ? furnishow_image_url( furnishow_setting( 'footer_logo' ), 'medium' ) : '';
+	if ( ! $src ) {
+		$src = get_template_directory_uri() . '/assets/images/logo-' . ( $light ? 'light' : 'dark' ) . '.webp';
+	}
+
 	printf(
 		'<a class="site-brand" href="%1$s" rel="home"><img src="%2$s" alt="%3$s" width="132" height="24"></a>',
 		esc_url( home_url( '/' ) ),
-		esc_url( get_template_directory_uri() . '/assets/images/logo-' . ( $light ? 'light' : 'dark' ) . '.webp' ),
+		esc_url( $src ),
 		esc_attr( get_bloginfo( 'name' ) )
 	);
 }

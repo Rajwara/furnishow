@@ -1,0 +1,1500 @@
+{
+	"media": [
+		"2017/06/Blog-1.webp",
+		"2017/06/Blog-2.webp",
+		"2017/06/Blog-3.webp",
+		"2017/06/Small-Details-That-Make-a-Big-Difference.webp",
+		"2026/09/AC-01_Luma_web_final_v7.glb",
+		"2026/09/Arco-Nesting-Coffee-Table-Set-1-1.webp",
+		"2026/09/Arco-Nesting-Coffee-Table-Set-back-1.webp",
+		"2026/09/Arco-Nesting-Coffee-Table-Set-close-up-1.webp",
+		"2026/09/Arco-Nesting-Coffee-Table-Set-side-1.webp",
+		"2026/09/Arco-Sculptural-Dining-Table-back-1.webp",
+		"2026/09/Arco-Sculptural-Dining-Table-close-up-1.webp",
+		"2026/09/Arco-Sculptural-Dining-Table-front-1.webp",
+		"2026/09/Arco-Sculptural-Dining-Table-side-1.webp",
+		"2026/09/Arco-Sculptural-Dining-Table.glb",
+		"2026/09/Arden-Contemporary-Sofa-2.webp",
+		"2026/09/Arden-Contemporary-Sofa-back-1.webp",
+		"2026/09/Arden-Contemporary-Sofa-close-up-1.webp",
+		"2026/09/Arden-Contemporary-Sofa-side-1.webp",
+		"2026/09/Arden-Contemporary-Sofa.glb",
+		"2026/09/Arden-Wooden-Frame-Ottoman-Bench-back-1.webp",
+		"2026/09/Arden-Wooden-Frame-Ottoman-Bench-close-up-1.webp",
+		"2026/09/Arden-Wooden-Frame-Ottoman-Bench-front.webp",
+		"2026/09/Arden-Wooden-Frame-Ottoman-Bench-side-1.webp",
+		"2026/09/Arlo-Sculptural-Console-Table-1.webp",
+		"2026/09/Arlo-Sculptural-Console-Table-close-up-1.webp",
+		"2026/09/Arlo-Sculptural-Console-Table-front-1.webp",
+		"2026/09/Arlo-Sculptural-Console-Table-side-1.webp",
+		"2026/09/Arlo_Console_Table_v4.glb",
+		"2026/09/Aurelia-Dining-Chair-back-1.webp",
+		"2026/09/Aurelia-Dining-Chair-close-up-1.webp",
+		"2026/09/Aurelia-Dining-Chair-front-1.webp",
+		"2026/09/Aurelia-Dining-Chair-side-1.webp",
+		"2026/09/Aurelia-Marble-Accent-End-Table-1.webp",
+		"2026/09/Aurelia-Marble-Accent-End-Table-back-1.webp",
+		"2026/09/Aurelia-Marble-Accent-End-Table-close-up-1.webp",
+		"2026/09/Aurelia-Marble-Accent-End-Table-side-1.webp",
+		"2026/09/Aurelia-Radiant-Wood-Credenza-1.webp",
+		"2026/09/Aurelia-Radiant-Wood-Credenza-close-up-1.webp",
+		"2026/09/Aurelia-Radiant-Wood-Credenza-front-1.webp",
+		"2026/09/Aurelia-Radiant-Wood-Credenza-side-1.webp",
+		"2026/09/Aurelia-Round-Accent-End-Table-1.webp",
+		"2026/09/Aurelia-Round-Accent-End-Table-close-up.webp",
+		"2026/09/Aurelia-Round-Accent-End-Table-front-1.webp",
+		"2026/09/Aurelia-Round-Accent-End-Table-side-2.webp",
+		"2026/09/Aurelia-Round-Accent-End-Table2-1.glb",
+		"2026/09/Aveline-Panel-Bed-close-up-2.webp",
+		"2026/09/Aveline-Panel-Bed-close-up.webp",
+		"2026/09/Aveline-Panel-Bed-side.webp",
+		"2026/09/Aveline-Panel-Bed.webp",
+		"2026/09/Axis-Contemporary-TV-Console-close-up-2.webp",
+		"2026/09/Axis-Contemporary-TV-Console-front.webp",
+		"2026/09/Axis-Contemporary-TV-Console-side.webp",
+		"2026/09/Axis-Contemporary-TV-Console.webp",
+		"2026/09/Celeste-Quilted-Dining-Chair-back-1.webp",
+		"2026/09/Celeste-Quilted-Dining-Chair-close-up-1.webp",
+		"2026/09/Celeste-Quilted-Dining-Chair-front-1.webp",
+		"2026/09/Celeste-Quilted-Dining-Chair-side-1.webp",
+		"2026/09/Eclipse-Noir-Foyer-Table-back-1.webp",
+		"2026/09/Eclipse-Noir-Foyer-Table-close-up-1.webp",
+		"2026/09/Eclipse-Noir-Foyer-Table-side-1.webp",
+		"2026/09/Eclipse-Noir-Foyer-Table.glb",
+		"2026/09/Eclipse-Noir-Foyer-Table.webp",
+		"2026/09/Elara-Contemporary-Storage-Credenza-back.webp",
+		"2026/09/Elara-Contemporary-Storage-Credenza-side-2.webp",
+		"2026/09/Elara-Contemporary-Storage-Credenza-side.webp",
+		"2026/09/Elara-Contemporary-Storage-Credenza.webp",
+		"2026/09/Elara-Sculpted-Sofa-close-up-1.webp",
+		"2026/09/Elara-Sculpted-Sofa-front-1.webp",
+		"2026/09/Elara-Sculpted-Sofa-side-1.webp",
+		"2026/09/Elara-Sculpted-Sofa.webp",
+		"2026/09/Forma-Modular-Coffee-Table-Set-front.webp",
+		"2026/09/Forma-Modular-Coffee-Table-Set-side-2.webp",
+		"2026/09/Forma-Modular-Coffee-Table-Set-side.webp",
+		"2026/09/Forma-Modular-Coffee-Table-Set.glb",
+		"2026/09/Forma-Modular-Coffee-Table-Set.webp",
+		"2026/09/Luma-Curved-Arm-Chair-close-up.webp",
+		"2026/09/Luma-Curved-Arm-Chair-front.webp",
+		"2026/09/Luma-Curved-Arm-Chair-side.webp",
+		"2026/09/Luma-Curved-Arm-Chair.webp",
+		"2026/09/Luna-Geometric-Console-Table-close-up.webp",
+		"2026/09/Luna-Geometric-Console-Table-front.webp",
+		"2026/09/Luna-Geometric-Console-Table-side-2.webp",
+		"2026/09/Luna-Geometric-Console-Table-side.webp",
+		"2026/09/Luna-Sculptural-Ottoman-Set-back.webp",
+		"2026/09/Luna-Sculptural-Ottoman-Set-front.webp",
+		"2026/09/Luna-Sculptural-Ottoman-Set-side.webp",
+		"2026/09/Luna-Sculptural-Ottoman-Set.webp",
+		"2026/09/Milano-Curved-Panel-Bed-front.webp",
+		"2026/09/Milano-Curved-Panel-Bed-side-2.webp",
+		"2026/09/Milano-Curved-Panel-Bed-side.webp",
+		"2026/09/Milano-Curved-Panel-Bed.webp",
+		"2026/09/Nactune-Parquet-Dining-Table1.glb",
+		"2026/09/Nocturne-Parquet-Dining-Table-back.webp",
+		"2026/09/Nocturne-Parquet-Dining-Table-close-up.webp",
+		"2026/09/Nocturne-Parquet-Dining-Table-front.webp",
+		"2026/09/Nocturne-Parquet-Dining-Table-side.webp",
+		"2026/09/Nola-Contour-Arm-Chair-close-up.webp",
+		"2026/09/Nola-Contour-Arm-Chair-front.webp",
+		"2026/09/Nola-Contour-Arm-Chair-side.webp",
+		"2026/09/Nola-Contour-Arm-Chair.webp",
+		"2026/09/Nova-Rounded-TV-Console-close-up.webp",
+		"2026/09/Nova-Rounded-TV-Console-front.webp",
+		"2026/09/Nova-Rounded-TV-Console-side-2.webp",
+		"2026/09/Nova-Rounded-TV-Console-side.webp",
+		"2026/09/Obsidian-Luxe-Foyer-Table-close-up-1.webp",
+		"2026/09/Obsidian-Luxe-Foyer-Table-side-1.webp",
+		"2026/09/Obsidian-Luxe-Foyer-Table.webp",
+		"2026/09/Obsidian-Luxe-Foyer-Tablefront.webp",
+		"2026/09/Obsidian-Trio-Nesting-Foyer-Table-front.webp",
+		"2026/09/Obsidian-Trio-Nesting-Foyer-Tables-back-1.webp",
+		"2026/09/Obsidian-Trio-Nesting-Foyer-Tables-side-1.webp",
+		"2026/09/Obsidian-Trio-Nesting-Foyer-Tables.webp",
+		"2026/09/Orion-Frame-Arm-Chair-back.webp",
+		"2026/09/Orion-Frame-Arm-Chair-close-up.webp",
+		"2026/09/Orion-Frame-Arm-Chair-front.webp",
+		"2026/09/Orion-Frame-Arm-Chair.glb",
+		"2026/09/Orion-Frame-Arm-Chair.webp",
+		"2026/09/Orion-Luxe-TV-Console-1.webp",
+		"2026/09/Orion-Luxe-TV-Console-close-up.webp",
+		"2026/09/Orion-Luxe-TV-Console-front.webp",
+		"2026/09/Orion-Luxe-TV-Console-side.webp",
+		"2026/09/Soren-Lounge-Sofa-back-1.webp",
+		"2026/09/Soren-Lounge-Sofa-close-up-1.webp",
+		"2026/09/Soren-Lounge-Sofa-front-1.webp",
+		"2026/09/Soren-Lounge-Sofa-side-1.webp",
+		"2026/09/TC03_Axis_web.glb",
+		"2026/09/Terra-Sculptural-Coffee-Table-close-up.webp",
+		"2026/09/Terra-Sculptural-Coffee-Table-front.webp",
+		"2026/09/Terra-Sculptural-Coffee-Table-side.webp",
+		"2026/09/Terra-Sculptural-Coffee-Table.glb",
+		"2026/09/Terra-Sculptural-Coffee-Table.webp",
+		"2026/09/Valencia-Geometric-Bed.webp",
+		"2026/09/Valencia-Geometric-front.webp",
+		"2026/09/Valencia-Geometric-side-2.webp",
+		"2026/09/Valencia-Geometric-side.webp",
+		"2026/09/Valora-Signature-Dining-Chair-back-1.webp",
+		"2026/09/Valora-Signature-Dining-Chair-front-1.webp",
+		"2026/09/Valora-Signature-Dining-Chair-side-1.webp",
+		"2026/09/Valora-Signature-Dining-Chair-side-2.webp",
+		"2026/09/Vela-Marble-Dining-Table-back.webp",
+		"2026/09/Vela-Marble-Dining-Table-close-up.webp",
+		"2026/09/Vela-Marble-Dining-Table-front.webp",
+		"2026/09/Vela-Marble-Dining-Table-side.webp",
+		"2026/09/Vela-Marble-Dining-Table3.glb",
+		"2026/09/Vela-Sculptural-Console-Table-close-up.webp",
+		"2026/09/Vela-Sculptural-Console-Table-front.webp",
+		"2026/09/Vela-Sculptural-Console-Table-side-2.webp",
+		"2026/09/Vela-Sculptural-Console-Table.glb",
+		"2026/09/Vela-Sculptural-Console-Table.webp",
+		"2026/09/Vento-Geometric-Wood-Credenza-back-1.webp",
+		"2026/09/Vento-Geometric-Wood-Credenza-front-1.webp",
+		"2026/09/Vento-Geometric-Wood-Credenza-side-1.webp",
+		"2026/09/Vento-Geometric-Wood-Credenza.webp",
+		"2026/09/Vero-Sculptural-End-Table-back-1.webp",
+		"2026/09/Vero-Sculptural-End-Table-close-up-1.webp",
+		"2026/09/Vero-Sculptural-End-Table-side-1.webp",
+		"2026/09/Vero-Sculptural-End-Table.webp",
+		"2026/09/Verona-Modular-Ottoman-Bench-back-1.webp",
+		"2026/09/Verona-Modular-Ottoman-Bench-close-up-1.webp",
+		"2026/09/Verona-Modular-Ottoman-Bench-side-1.webp",
+		"2026/09/Verona-Modular-Ottoman-Bench.webp",
+		"2026/09/Video-1.mp4",
+		"2026/10/furnishow-video-1.mp4",
+		"2026/10/furnishow-video-2.mp4",
+		"2026/10/furnishow-video-3.mp4",
+		"2026/10/furnishow-video-4.mp4"
+	],
+	"categories": [
+		{
+			"slug": "sofa-sets",
+			"name": "Sofa Sets",
+			"image": "2026/09/Arden-Contemporary-Sofa-2.webp"
+		},
+		{
+			"slug": "dining-chairs",
+			"name": "Dining Chairs",
+			"image": "2026/09/Aurelia-Dining-Chair-front-1.webp"
+		},
+		{
+			"slug": "arm-chairs",
+			"name": "Arm Chairs",
+			"image": "2026/09/Orion-Frame-Arm-Chair.webp"
+		},
+		{
+			"slug": "beds",
+			"name": "Beds",
+			"image": "2026/09/Milano-Curved-Panel-Bed.webp"
+		},
+		{
+			"slug": "console-tables",
+			"name": "Console Tables",
+			"image": "2026/09/Arlo-Sculptural-Console-Table-1.webp"
+		},
+		{
+			"slug": "coffee-tables",
+			"name": "Coffee Tables",
+			"image": "2026/09/Arco-Nesting-Coffee-Table-Set-1-1.webp"
+		},
+		{
+			"slug": "ottoman-bench",
+			"name": "Ottoman / Bench",
+			"image": "2026/09/Luna-Sculptural-Ottoman-Set.webp"
+		},
+		{
+			"slug": "credenza",
+			"name": "Credenza",
+			"image": "2026/09/Aurelia-Radiant-Wood-Credenza-1.webp"
+		},
+		{
+			"slug": "end-tables",
+			"name": "End Tables",
+			"image": "2026/09/Vero-Sculptural-End-Table.webp"
+		},
+		{
+			"slug": "tv-console",
+			"name": "TV Console",
+			"image": "2026/09/Orion-Luxe-TV-Console-1.webp"
+		},
+		{
+			"slug": "dining-tables",
+			"name": "Dining Tables",
+			"image": "2026/09/Arco-Sculptural-Dining-Table-front-1.webp"
+		},
+		{
+			"slug": "foyer-tables",
+			"name": "Foyer Tables",
+			"image": "2026/09/Obsidian-Luxe-Foyer-Table.webp"
+		}
+	],
+	"products": [
+		{
+			"name": "Obsidian Trio Nesting Foyer Tables",
+			"slug": "obsidian-trio-nesting-foyer-tables",
+			"sku": "FT-03",
+			"regular_price": "33000",
+			"sale_price": "28000",
+			"description": "<p>Modern nesting tables with a sleek design, perfect for adding style and functionality to your entryway or living space.</p>",
+			"short_description": "<p>Modern nesting tables with a sleek design, perfect for adding style and functionality to your entryway or living space.</p>",
+			"categories": [
+				"foyer-tables"
+			],
+			"tags": [
+				"Foyer Table",
+				"Luxury Side Tables",
+				"Nesting Tables"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Obsidian-Trio-Nesting-Foyer-Table-front.webp",
+				"2026/09/Obsidian-Trio-Nesting-Foyer-Tables-back-1.webp",
+				"2026/09/Obsidian-Trio-Nesting-Foyer-Tables-side-1.webp",
+				"2026/09/Obsidian-Trio-Nesting-Foyer-Tables.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Eclipse Noir Foyer Table",
+			"slug": "eclipse-noir-foyer-table",
+			"sku": "FT-02",
+			"regular_price": "36000",
+			"sale_price": "30500",
+			"description": "<p>The Eclipse Noir Foyer Table brings dramatic elegance and contemporary luxury.</p>",
+			"short_description": "<p>The Eclipse Noir Foyer Table brings dramatic elegance and contemporary luxury.</p>",
+			"categories": [
+				"foyer-tables"
+			],
+			"tags": [
+				"Entryway Furniture",
+				"Foyer Table",
+				"Modern Foyer Furniture"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Eclipse-Noir-Foyer-Table.webp",
+				"2026/09/Eclipse-Noir-Foyer-Table-side-1.webp",
+				"2026/09/Eclipse-Noir-Foyer-Table-back-1.webp",
+				"2026/09/Eclipse-Noir-Foyer-Table-close-up-1.webp"
+			],
+			"model": "2026/09/Eclipse-Noir-Foyer-Table.glb",
+			"details": []
+		},
+		{
+			"name": "Obsidian Luxe Foyer Table",
+			"slug": "obsidian-luxe-foyer-table",
+			"sku": "FT-01",
+			"regular_price": "40000",
+			"sale_price": "34000",
+			"description": "<p>The Obsidian Luxe Foyer Table is a bold expression of contemporary luxury with marble and gold detailing.</p>",
+			"short_description": "<p>The Obsidian Luxe Foyer Table is a bold expression of contemporary luxury with marble and gold detailing.</p>",
+			"categories": [
+				"foyer-tables"
+			],
+			"tags": [
+				"Entryway Table",
+				"Foyer Table",
+				"Luxury Furniture"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Obsidian-Luxe-Foyer-Table.webp",
+				"2026/09/Obsidian-Luxe-Foyer-Tablefront.webp",
+				"2026/09/Obsidian-Luxe-Foyer-Table-side-1.webp",
+				"2026/09/Obsidian-Luxe-Foyer-Table-close-up-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Nocturne Parquet Dining Table",
+			"slug": "nocturne-parquet-dining-table",
+			"sku": "DT-03",
+			"regular_price": "55000",
+			"sale_price": "46500",
+			"description": "<p>The Nocturne Parquet Dining Table blends timeless craftsmanship with modern luxury.</p>",
+			"short_description": "<p>The Nocturne Parquet Dining Table blends timeless craftsmanship with modern luxury.</p>",
+			"categories": [
+				"dining-tables"
+			],
+			"tags": [
+				"Dining Table",
+				"Parquet Dining Table",
+				"Wooden Dining Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Nocturne-Parquet-Dining-Table-front.webp",
+				"2026/09/Nocturne-Parquet-Dining-Table-back.webp",
+				"2026/09/Nocturne-Parquet-Dining-Table-side.webp",
+				"2026/09/Nocturne-Parquet-Dining-Table-close-up.webp"
+			],
+			"model": "2026/09/Nactune-Parquet-Dining-Table1.glb",
+			"details": []
+		},
+		{
+			"name": "Vela Marble Dining Table",
+			"slug": "vela-marble-dining-table",
+			"sku": "DT-02",
+			"regular_price": "62000",
+			"sale_price": "52500",
+			"description": "<p>The Vela Marble Dining Table showcases natural elegance and contemporary craftsmanship.</p>",
+			"short_description": "<p>The Vela Marble Dining Table showcases natural elegance and contemporary craftsmanship.</p>",
+			"categories": [
+				"dining-tables"
+			],
+			"tags": [
+				"Dining Table",
+				"Luxury Dining Table",
+				"Marble Dining Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Vela-Marble-Dining-Table-front.webp",
+				"2026/09/Vela-Marble-Dining-Table-back.webp",
+				"2026/09/Vela-Marble-Dining-Table-side.webp",
+				"2026/09/Vela-Marble-Dining-Table-close-up.webp"
+			],
+			"model": "2026/09/Vela-Marble-Dining-Table3.glb",
+			"details": [
+				{
+					"title": "Description",
+					"text": "The Vela Marble Dining Table combines a refined marble-look surface with a strong sculptural base, creating a sophisticated focal point for contemporary dining spaces. Its balanced proportions and softly finished edges give the table an elegant presence while keeping the overall design clean and versatile.\nDesigned for both everyday dining and entertaining, Vela offers a generous surface with a timeless material palette suited to modern interiors."
+				},
+				{
+					"title": "Dimensions",
+					"text": "Overall: 220 cm W × 100 cm D × 75 cm H\nTabletop Thickness: 4 cm\nClearance Under Table: 70 cm\nSeating Capacity: 6–8 people\nProduct Weight: Approx. 98 kg\nDimensions are approximate and may vary slightly between pieces."
+				},
+				{
+					"title": "Material and Finish",
+					"text": "Tabletop: Engineered marble with natural stone-inspired veining\nBase: Solid timber with engineered hardwood reinforcement\nBase Finish: Deep walnut stain with satin protective coating\nTop Finish: Smooth honed marble-look finish\nEdge Detail: Softly rounded edges and corners"
+				},
+				{
+					"title": "Delivery & Returns",
+					"text": "Delivery:\nStandard furniture delivery is available to selected metropolitan and regional locations. Please allow approximately 4–6 weeks for delivery, depending on stock availability and destination.\nDue to the size and weight of the table, two-person delivery may be required. Some assembly may be necessary on arrival.\nReturns:\nEligible unused items may be returned within 14 days of delivery, provided they are in their original condition and packaging.\nDelivery and return shipping charges are non-refundable. Made-to-order, customised and clearance products are excluded from change-of-mind returns.\nPlease inspect the table upon delivery and report any damage or manufacturing faults within 48 hours."
+				}
+			]
+		},
+		{
+			"name": "Arco Sculptural Dining Table",
+			"slug": "arco-sculptural-dining-table",
+			"sku": "DT-01",
+			"regular_price": "52000",
+			"sale_price": "44000",
+			"description": "<p>The Arco Sculptural Dining Table combines bold architectural form with refined contemporary elegance.</p>",
+			"short_description": "<p>The Arco Sculptural Dining Table combines bold architectural form with refined contemporary elegance.</p>",
+			"categories": [
+				"dining-tables"
+			],
+			"tags": [
+				"Dining Table",
+				"Modern Dining Table",
+				"Sculptural Dining Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Arco-Sculptural-Dining-Table-front-1.webp",
+				"2026/09/Arco-Sculptural-Dining-Table-side-1.webp",
+				"2026/09/Arco-Sculptural-Dining-Table-back-1.webp",
+				"2026/09/Arco-Sculptural-Dining-Table-close-up-1.webp"
+			],
+			"model": "2026/09/Arco-Sculptural-Dining-Table.glb",
+			"details": [
+				{
+					"title": "Description",
+					"text": "The Arco Sculptural Dining Table combines natural stone character with a bold, architectural base. Its softly rounded rectangular top features expressive marble-inspired veining, balanced by a sculptural timber frame that creates a striking sense of movement beneath the surface.\nDesigned as a statement piece for contemporary dining spaces, Arco brings together refined materials, warm tones and a distinctive silhouette while remaining practical for everyday dining and entertaining."
+				},
+				{
+					"title": "Dimensions",
+					"text": "Overall: 220 cm W × 100 cm D × 75 cm H\nTabletop Thickness: 4 cm\nClearance Under Table: 70 cm\nSeating Capacity: 6–8 people\nProduct Weight: Approx. 95 kg"
+				},
+				{
+					"title": "Material and Finish",
+					"text": "Tabletop: Engineered stone with marble-effect veining\nBase: Solid ash timber and engineered hardwood\nBase Finish: Dark walnut stain with a satin protective coating\nTop Finish: Smooth honed finish\nEdge Detail: Softly rounded corners and edges"
+				},
+				{
+					"title": "Delivery & Returns",
+					"text": "Delivery:\nStandard furniture delivery is available within selected metropolitan and regional areas. Please allow approximately 4–6 weeks for delivery, depending on stock availability and your location.\nDue to the size and weight of this item, two-person delivery may be required. Assembly may be required upon arrival.\nReturns:\nReturns are accepted within 14 days of delivery for eligible unused items returned in their original condition and packaging.\nDelivery and return shipping charges are non-refundable. Made-to-order, customised or clearance products are not eligible for change-of-mind returns.\nImportant: Please inspect the product at the time of delivery and report any damage or manufacturing faults within 48 hours."
+				}
+			]
+		},
+		{
+			"name": "Axis Contemporary TV Console",
+			"slug": "axis-contemporary-tv-console",
+			"sku": "TC-03",
+			"regular_price": "38000",
+			"sale_price": "32000",
+			"description": "<p>The Axis Contemporary TV Console features a sleek architectural design with clean geometric lines and modern storage.</p>",
+			"short_description": "<p>The Axis Contemporary TV Console features a sleek architectural design with clean geometric lines and modern storage.</p>",
+			"categories": [
+				"tv-console"
+			],
+			"tags": [
+				"Contemporary TV Unit",
+				"Media Console",
+				"TV Console"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Axis-Contemporary-TV-Console.webp",
+				"2026/09/Axis-Contemporary-TV-Console-front.webp",
+				"2026/09/Axis-Contemporary-TV-Console-close-up-2.webp",
+				"2026/09/Axis-Contemporary-TV-Console-side.webp"
+			],
+			"model": "2026/09/TC03_Axis_web.glb",
+			"details": []
+		},
+		{
+			"name": "Nova Rounded TV Console",
+			"slug": "nova-rounded-tv-console",
+			"sku": "TC-02",
+			"regular_price": "40000",
+			"sale_price": "34000",
+			"description": "<p>The Nova Rounded TV Console brings together soft contemporary curves with a refined luxury aesthetic.</p>",
+			"short_description": "<p>The Nova Rounded TV Console brings together soft contemporary curves with a refined luxury aesthetic.</p>",
+			"categories": [
+				"tv-console"
+			],
+			"tags": [
+				"Luxury Entertainment Center",
+				"Media Unit",
+				"Modern TV Stand",
+				"TV Console"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Nova-Rounded-TV-Console-front.webp",
+				"2026/09/Nova-Rounded-TV-Console-side-2.webp",
+				"2026/09/Nova-Rounded-TV-Console-side.webp",
+				"2026/09/Nova-Rounded-TV-Console-close-up.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Orion Luxe TV Console",
+			"slug": "orion-luxe-tv-console",
+			"sku": "TC-01",
+			"regular_price": "45000",
+			"sale_price": "38000",
+			"description": "<p>The Orion Luxe TV Console combines contemporary elegance with bold architectural design and premium storage features.</p>",
+			"short_description": "<p>The Orion Luxe TV Console combines contemporary elegance with bold architectural design and premium storage features.</p>",
+			"categories": [
+				"tv-console"
+			],
+			"tags": [
+				"Luxury TV Unit",
+				"Media Console",
+				"Modern TV Stand",
+				"TV Console"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Orion-Luxe-TV-Console-1.webp",
+				"2026/09/Orion-Luxe-TV-Console-front.webp",
+				"2026/09/Orion-Luxe-TV-Console-close-up.webp",
+				"2026/09/Orion-Luxe-TV-Console-side.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Aurelia Marble Accent End Table",
+			"slug": "aurelia-marble-accent-end-table",
+			"sku": "ET-03",
+			"regular_price": "23000",
+			"sale_price": "19500",
+			"description": "<p>The Aurelia Marble Accent End Table blends sculptural elegance with contemporary luxury through marble-inspired surfaces and a refined base.</p>",
+			"short_description": "<p>The Aurelia Marble Accent End Table blends sculptural elegance with contemporary luxury through marble-inspired surfaces and a refined base.</p>",
+			"categories": [
+				"end-tables"
+			],
+			"tags": [
+				"Accent Table",
+				"End Table",
+				"Luxury Furniture",
+				"Marble End Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Aurelia-Marble-Accent-End-Table-1.webp",
+				"2026/09/Aurelia-Marble-Accent-End-Table-side-1.webp",
+				"2026/09/Aurelia-Marble-Accent-End-Table-close-up-1.webp",
+				"2026/09/Aurelia-Marble-Accent-End-Table-back-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Aurelia Round Accent End Table",
+			"slug": "aurelia-round-accent-end-table",
+			"sku": "ET-02",
+			"regular_price": "19000",
+			"sale_price": "16000",
+			"description": "<p>The Aurelia Round Accent End Table combines elegant simplicity with a striking geometric base and luxury modern styling.</p>",
+			"short_description": "<p>The Aurelia Round Accent End Table combines elegant simplicity with a striking geometric base and luxury modern styling.</p>",
+			"categories": [
+				"end-tables"
+			],
+			"tags": [
+				"Accent Table",
+				"End Table",
+				"Modern Side Table",
+				"Round End Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Aurelia-Round-Accent-End-Table-1.webp",
+				"2026/09/Aurelia-Round-Accent-End-Table-side-2.webp",
+				"2026/09/Aurelia-Round-Accent-End-Table-front-1.webp",
+				"2026/09/Aurelia-Round-Accent-End-Table-close-up.webp"
+			],
+			"model": "2026/09/Aurelia-Round-Accent-End-Table2-1.glb",
+			"details": []
+		},
+		{
+			"name": "Vero Sculptural End Table",
+			"slug": "vero-sculptural-end-table",
+			"sku": "ET-01",
+			"regular_price": "16000",
+			"sale_price": "13500",
+			"description": "<p>The Vero Sculptural End Table features a bold architectural silhouette with a smooth organic tabletop and contemporary base design.</p>",
+			"short_description": "<p>The Vero Sculptural End Table features a bold architectural silhouette with a smooth organic tabletop and contemporary base design.</p>",
+			"categories": [
+				"end-tables"
+			],
+			"tags": [
+				"Accent Table",
+				"End Table",
+				"Modern End Table",
+				"Sculptural End Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Vero-Sculptural-End-Table.webp",
+				"2026/09/Vero-Sculptural-End-Table-back-1.webp",
+				"2026/09/Vero-Sculptural-End-Table-close-up-1.webp",
+				"2026/09/Vero-Sculptural-End-Table-side-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Vento Geometric Wood Credenza",
+			"slug": "vento-geometric-wood-credenza",
+			"sku": "CR-03",
+			"regular_price": "43000",
+			"sale_price": "36500",
+			"description": "<p>The Vento Geometric Wood Credenza brings bold architectural character with geometric panel detailing and a sophisticated wood finish.</p>",
+			"short_description": "<p>The Vento Geometric Wood Credenza brings bold architectural character with geometric panel detailing and a sophisticated wood finish.</p>",
+			"categories": [
+				"credenza"
+			],
+			"tags": [
+				"Credenza",
+				"Geometric Credenza",
+				"Luxury Sideboard",
+				"Wooden Credenza"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Vento-Geometric-Wood-Credenza-front-1.webp",
+				"2026/09/Vento-Geometric-Wood-Credenza.webp",
+				"2026/09/Vento-Geometric-Wood-Credenza-back-1.webp",
+				"2026/09/Vento-Geometric-Wood-Credenza-side-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Elara Contemporary Storage Credenza",
+			"slug": "elara-contemporary-storage-credenza",
+			"sku": "CR-02",
+			"regular_price": "40000",
+			"sale_price": "34000",
+			"description": "<p>The Elara Contemporary Storage Credenza combines elegant simplicity with a refined modern aesthetic and premium storage design.</p>",
+			"short_description": "<p>The Elara Contemporary Storage Credenza combines elegant simplicity with a refined modern aesthetic and premium storage design.</p>",
+			"categories": [
+				"credenza"
+			],
+			"tags": [
+				"Credenza",
+				"Luxury Credenza",
+				"Modern Credenza",
+				"Storage Cabinet"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Elara-Contemporary-Storage-Credenza-back.webp",
+				"2026/09/Elara-Contemporary-Storage-Credenza-side.webp",
+				"2026/09/Elara-Contemporary-Storage-Credenza.webp",
+				"2026/09/Elara-Contemporary-Storage-Credenza-side-2.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Aurelia Radiant Wood Credenza",
+			"slug": "aurelia-radiant-wood-credenza",
+			"sku": "CR-01",
+			"regular_price": "45000",
+			"sale_price": "38000",
+			"description": "<p>The Aurelia Radiant Wood Credenza showcases a refined blend of natural warmth and contemporary artistry with a rich wood finish and sculptural design.</p>",
+			"short_description": "<p>The Aurelia Radiant Wood Credenza showcases a refined blend of natural warmth and contemporary artistry with a rich wood finish and sculptural design.</p>",
+			"categories": [
+				"credenza"
+			],
+			"tags": [
+				"Credenza",
+				"Luxury Storage Cabinet",
+				"Modern Credenza",
+				"Wooden Credenza"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Aurelia-Radiant-Wood-Credenza-1.webp",
+				"2026/09/Aurelia-Radiant-Wood-Credenza-front-1.webp",
+				"2026/09/Aurelia-Radiant-Wood-Credenza-side-1.webp",
+				"2026/09/Aurelia-Radiant-Wood-Credenza-close-up-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Verona Modular Ottoman Bench",
+			"slug": "verona-modular-ottoman-bench",
+			"sku": "OT-03",
+			"regular_price": "28000",
+			"sale_price": "23500",
+			"description": "<p>The Verona Modular Ottoman Bench combines sleek contemporary design with luxurious comfort. Featuring a soft upholstered surface, refined panel detailing, and subtle metallic base accents, it creates a sophisticated statement piece.</p>",
+			"short_description": "<p>The Verona Modular Ottoman Bench combines sleek contemporary design with luxurious comfort. Featuring a soft upholstered surface, refined panel detailing, and subtle metallic base accents, it creates a sophisticated statement piece.</p>",
+			"categories": [
+				"ottoman-bench"
+			],
+			"tags": [
+				"Luxury Ottoman",
+				"Modern Ottoman",
+				"Modular Ottoman",
+				"Ottoman",
+				"Upholstered Ottoman"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Verona-Modular-Ottoman-Bench.webp",
+				"2026/09/Verona-Modular-Ottoman-Bench-back-1.webp",
+				"2026/09/Verona-Modular-Ottoman-Bench-side-1.webp",
+				"2026/09/Verona-Modular-Ottoman-Bench-close-up-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Arden Wooden Frame Ottoman Bench",
+			"slug": "arden-wooden-frame-ottoman-bench",
+			"sku": "OT-02",
+			"regular_price": "22000",
+			"sale_price": "18500",
+			"description": "<p>The Arden Wooden Frame Ottoman combines minimalist design with refined comfort. Featuring a natural wood structure, plush cream cushioning, and a clean elongated profile, it brings warmth and sophistication to contemporary interiors.</p>",
+			"short_description": "<p>The Arden Wooden Frame Ottoman combines minimalist design with refined comfort. Featuring a natural wood structure, plush cream cushioning, and a clean elongated profile, it brings warmth and sophistication to contemporary interiors.</p>",
+			"categories": [
+				"ottoman-bench"
+			],
+			"tags": [
+				"Accent Ottoman",
+				"Modern Ottoman",
+				"Ottoman",
+				"Ottoman Bench",
+				"Upholstered Ottoman",
+				"Wooden Ottoman"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Arden-Wooden-Frame-Ottoman-Bench-front.webp",
+				"2026/09/Arden-Wooden-Frame-Ottoman-Bench-back-1.webp",
+				"2026/09/Arden-Wooden-Frame-Ottoman-Bench-side-1.webp",
+				"2026/09/Arden-Wooden-Frame-Ottoman-Bench-close-up-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Luna Sculptural Ottoman Set",
+			"slug": "luna-sculptural-ottoman-set",
+			"sku": "OT-01",
+			"regular_price": "25000",
+			"sale_price": "21000",
+			"description": "<p>The Luna Sculptural Ottoman Set combines contemporary form with plush comfort. Upholstered in rich burgundy velvet, each piece features softly rounded edges and distinctive folded contours that create a refined sculptural look. Designed as versatile accent seating, the set brings warmth, texture, and modern character to living rooms, lounges, and sophisticated interior spaces.</p>",
+			"short_description": "<p>The Luna Sculptural Ottoman Set combines contemporary form with plush comfort. Upholstered in rich burgundy velvet, each piece features softly rounded edges and distinctive folded contours that create a refined sculptural look. Designed as versatile accent seating, the set brings warmth, texture, and modern character to living rooms, lounges, and sophisticated interior spaces.</p>",
+			"categories": [
+				"ottoman-bench"
+			],
+			"tags": [
+				"Accent Seating",
+				"Burgundy Ottoman",
+				"Contemporary Furniture",
+				"Living Room Furniture",
+				"Luxury Furniture",
+				"Modern Ottoman",
+				"Ottoman",
+				"Ottoman Set",
+				"Sculptural Ottoman",
+				"Upholstered Ottoman",
+				"Velvet Ottoman"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Luna-Sculptural-Ottoman-Set.webp",
+				"2026/09/Luna-Sculptural-Ottoman-Set-front.webp",
+				"2026/09/Luna-Sculptural-Ottoman-Set-side.webp",
+				"2026/09/Luna-Sculptural-Ottoman-Set-back.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Terra Sculptural Coffee Table",
+			"slug": "terra-sculptural-coffee-table",
+			"sku": "CF-03",
+			"regular_price": "40000",
+			"sale_price": "34000",
+			"description": "<p>The Terra Sculptural Coffee Table makes a striking statement with its organic, free-form silhouette and sculpted base. A richly figured dark wood top is framed by warm metallic detailing that flows naturally around the irregular contours. Bold yet refined, its artistic form brings distinctive character and a luxurious focal point to contemporary living spaces.</p>",
+			"short_description": "<p>The Terra Sculptural Coffee Table makes a striking statement with its organic, free-form silhouette and sculpted base. A richly figured dark wood top is framed by warm metallic detailing that flows naturally around the irregular contours. Bold yet refined, its artistic form brings distinctive character and a luxurious focal point to contemporary living spaces.</p>",
+			"categories": [
+				"coffee-tables"
+			],
+			"tags": [
+				"Coffee Table",
+				"Contemporary Furniture",
+				"Free Form Coffee Table",
+				"Living Room Furniture",
+				"Luxury Coffee Table",
+				"Metallic Coffee Table",
+				"Modern Coffee Table",
+				"Organic Coffee Table",
+				"Sculptural Coffee Table",
+				"Statement Furniture",
+				"Wood Coffee Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Terra-Sculptural-Coffee-Table.webp",
+				"2026/09/Terra-Sculptural-Coffee-Table-side.webp",
+				"2026/09/Terra-Sculptural-Coffee-Table-front.webp",
+				"2026/09/Terra-Sculptural-Coffee-Table-close-up.webp"
+			],
+			"model": "2026/09/Terra-Sculptural-Coffee-Table.glb",
+			"details": []
+		},
+		{
+			"name": "Forma Modular Coffee Table Set",
+			"slug": "forma-modular-coffee-table-set",
+			"sku": "CF-02",
+			"regular_price": "36000",
+			"sale_price": "30500",
+			"description": "<p>The Forma Modular Coffee Table Set features an architectural composition of three complementary geometric forms. Rich bronze-toned surfaces are paired with a striking grey marble element, creating a sophisticated contrast of texture and material. The low-profile modular design gives the table a bold contemporary presence, making it an elegant centrepiece for modern living rooms and luxury interiors.</p>",
+			"short_description": "<p>The Forma Modular Coffee Table Set features an architectural composition of three complementary geometric forms. Rich bronze-toned surfaces are paired with a striking grey marble element, creating a sophisticated contrast of texture and material. The low-profile modular design gives the table a bold contemporary presence, making it an elegant centrepiece for modern living rooms and luxury interiors.</p>",
+			"categories": [
+				"coffee-tables"
+			],
+			"tags": [
+				"Bronze Coffee Table",
+				"Coffee Table",
+				"Coffee Table Set",
+				"Contemporary Furniture",
+				"Geometric Coffee Table",
+				"Living Room Furniture",
+				"Luxury Coffee Table",
+				"Marble Coffee Table",
+				"Modern Coffee Table",
+				"Modular Coffee Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Forma-Modular-Coffee-Table-Set.webp",
+				"2026/09/Forma-Modular-Coffee-Table-Set-side-2.webp",
+				"2026/09/Forma-Modular-Coffee-Table-Set-side.webp",
+				"2026/09/Forma-Modular-Coffee-Table-Set-front.webp"
+			],
+			"model": "2026/09/Forma-Modular-Coffee-Table-Set.glb",
+			"details": []
+		},
+		{
+			"name": "Arco Nesting Coffee Table Set",
+			"slug": "arco-nesting-coffee-table-set",
+			"sku": "CF-01",
+			"regular_price": "30000",
+			"sale_price": "25500",
+			"description": "<p>The Arco Nesting Coffee Table Set pairs sculptural dark wood bases with elegant white marble-effect tops. Featuring two overlapping circular tables at different heights, the design creates a layered, contemporary look while offering flexible surface space. Its soft curves and contrasting materials make it a refined centrepiece for modern living rooms and sophisticated lounge settings.</p>",
+			"short_description": "<p>The Arco Nesting Coffee Table Set pairs sculptural dark wood bases with elegant white marble-effect tops. Featuring two overlapping circular tables at different heights, the design creates a layered, contemporary look while offering flexible surface space. Its soft curves and contrasting materials make it a refined centrepiece for modern living rooms and sophisticated lounge settings.</p>",
+			"categories": [
+				"coffee-tables"
+			],
+			"tags": [
+				"Coffee Table",
+				"Coffee Table Set",
+				"Contemporary Furniture",
+				"Dark Wood Coffee Table",
+				"Living Room Table",
+				"Marble Top Coffee Table",
+				"Modern Coffee Table",
+				"Nesting Coffee Tables",
+				"Round Coffee Table",
+				"Sculptural Furniture"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Arco-Nesting-Coffee-Table-Set-1-1.webp",
+				"2026/09/Arco-Nesting-Coffee-Table-Set-back-1.webp",
+				"2026/09/Arco-Nesting-Coffee-Table-Set-side-1.webp",
+				"2026/09/Arco-Nesting-Coffee-Table-Set-close-up-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Vela Sculptural Console Table",
+			"slug": "vela-sculptural-console-table",
+			"sku": "CT-03",
+			"regular_price": "39000",
+			"sale_price": "33000",
+			"description": "<p>The Vela Sculptural Console Table combines a rich dark wood tabletop with an expressive arrangement of intersecting gold-finish metal supports. Its angular, architectural base creates a striking sense of movement while giving the piece a refined contemporary character. Ideal for entryways, hallways, and sophisticated living spaces, it works beautifully as both a functional surface and a statement furniture piece.</p>",
+			"short_description": "<p>The Vela Sculptural Console Table combines a rich dark wood tabletop with an expressive arrangement of intersecting gold-finish metal supports. Its angular, architectural base creates a striking sense of movement while giving the piece a refined contemporary character. Ideal for entryways, hallways, and sophisticated living spaces, it works beautifully as both a functional surface and a statement furniture piece.</p>",
+			"categories": [
+				"console-tables"
+			],
+			"tags": [
+				"Console Table",
+				"Contemporary Furniture",
+				"Dark Wood Console",
+				"Entryway Table",
+				"Gold Console Table",
+				"Hallway Console",
+				"Luxury Furniture",
+				"Metal Base Console",
+				"Modern Console",
+				"Sculptural Console Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Vela-Sculptural-Console-Table-front.webp",
+				"2026/09/Vela-Sculptural-Console-Table.webp",
+				"2026/09/Vela-Sculptural-Console-Table-side-2.webp",
+				"2026/09/Vela-Sculptural-Console-Table-close-up.webp"
+			],
+			"model": "2026/09/Vela-Sculptural-Console-Table.glb",
+			"details": [
+				{
+					"title": "Description",
+					"text": "The Vela Sculptural Console Table is designed as a refined statement piece with a bold, architectural silhouette. Its smooth tabletop is balanced by a distinctive sculptural base, creating a sense of movement while maintaining a clean contemporary look.\nPerfect for entryways, hallways or living spaces, Vela provides an elegant surface for decorative objects, lighting or everyday essentials without overwhelming the room."
+				},
+				{
+					"title": "Dimensions",
+					"text": "Overall: 150 cm W × 40 cm D × 78 cm H\nTabletop Thickness: 3.5 cm\nClearance Under Table: 72 cm\nProduct Weight: Approx. 48 kg"
+				},
+				{
+					"title": "Material and Finish",
+					"text": "Tabletop: Engineered stone with a refined natural-stone appearance\nBase: Solid timber with engineered hardwood reinforcement\nBase Finish: Rich walnut stain with a satin protective coating\nTop Finish: Smooth honed finish\nEdge Detail: Softly rounded edges and corners"
+				},
+				{
+					"title": "Delivery & Returns",
+					"text": "Delivery:\nStandard furniture delivery is available to selected metropolitan and regional locations. Please allow approximately 3–5 weeks for delivery, depending on stock availability and destination.\nDue to the size and weight of the console, two-person delivery may be required. Minor assembly may be necessary on arrival.\nReturns:\nEligible unused items may be returned within 14 days of delivery, provided they are in their original condition and packaging.\nDelivery and return shipping charges are non-refundable. Made-to-order, customised and clearance products are excluded from change-of-mind returns.\nPlease inspect the item upon delivery and report any damage or manufacturing faults within 48 hours."
+				}
+			]
+		},
+		{
+			"name": "Luna Geometric Console Table",
+			"slug": "luna-geometric-console-table",
+			"sku": "CT-02",
+			"regular_price": "35000",
+			"sale_price": "29500",
+			"description": "<p>The Luna Geometric Console Table brings together bold geometry and refined metallic detailing for a sophisticated contemporary look. Its sleek dark tabletop is supported by a striking circular pedestal and contrasting cylindrical gold-finish column, creating a sculptural focal point. Ideal for entryways, hallways, and modern living spaces, it adds an elegant architectural presence to the interior.</p>",
+			"short_description": "<p>The Luna Geometric Console Table brings together bold geometry and refined metallic detailing for a sophisticated contemporary look. Its sleek dark tabletop is supported by a striking circular pedestal and contrasting cylindrical gold-finish column, creating a sculptural focal point. Ideal for entryways, hallways, and modern living spaces, it adds an elegant architectural presence to the interior.</p>",
+			"categories": [
+				"console-tables"
+			],
+			"tags": [
+				"Console Table",
+				"Contemporary Console Table",
+				"Entryway Table",
+				"Geometric Console Table",
+				"Gold Accent Furniture",
+				"Hallway Console",
+				"Luxury Furniture",
+				"Modern Console",
+				"Sculptural Furniture",
+				"Statement Furniture"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Luna-Geometric-Console-Table-front.webp",
+				"2026/09/Luna-Geometric-Console-Table-side.webp",
+				"2026/09/Luna-Geometric-Console-Table-close-up.webp",
+				"2026/09/Luna-Geometric-Console-Table-side-2.webp"
+			],
+			"model": "",
+			"details": [
+				{
+					"title": "Description",
+					"text": "The Luna Geometric Console Table brings a refined architectural presence to contemporary interiors. Defined by its clean lines and sculptural geometric base, the design balances visual interest with a sleek, understated profile.\nIdeal for entryways, hallways or living spaces, Luna works beautifully as a statement surface for decorative objects, lighting and everyday essentials while maintaining an elegant, modern feel."
+				},
+				{
+					"title": "Dimensions",
+					"text": "Overall: 140 cm W × 40 cm D × 78 cm H\nTabletop Thickness: 3 cm\nClearance Under Table: 72 cm\nProduct Weight: Approx. 42 kg"
+				},
+				{
+					"title": "Material and Finish",
+					"text": "Tabletop: Engineered stone with a smooth natural-stone appearance\nBase: Solid timber and engineered hardwood\nBase Finish: Deep walnut stain with a satin protective coating\nTop Finish: Smooth honed finish\nEdge Detail: Refined straight edges with softly finished corners\nNatural variations in grain, tone and surface pattern are part of the character of the piece and may differ slightly between products."
+				},
+				{
+					"title": "Delivery & Returns",
+					"text": "Delivery:\nStandard furniture delivery is available within selected metropolitan and regional areas. Please allow approximately 3–5 weeks for delivery, depending on stock availability and your location.\nDue to the size and weight of this piece, two-person delivery may be required. Minor assembly may be required upon arrival.\nReturns:\nReturns are accepted within 14 days of delivery for eligible unused items returned in their original condition and packaging.\nDelivery and return shipping charges are non-refundable. Made-to-order, customised or clearance products are not eligible for change-of-mind returns.\nPlease inspect the product upon delivery and report any damage or manufacturing faults within 48 hours."
+				}
+			]
+		},
+		{
+			"name": "Arlo Sculptural Console Table",
+			"slug": "arlo-sculptural-console-table",
+			"sku": "CT-01",
+			"regular_price": "32000",
+			"sale_price": "27000",
+			"description": "<p>The Arlo Sculptural Console Table combines natural warmth with a distinctive architectural form. Its elongated wooden top features softly rounded edges, supported by a bold sculptural pedestal with elegant cut-out detailing. The rich wood grain and organic curves create a refined statement piece ideal for contemporary entryways, living spaces, and sophisticated interiors.</p>",
+			"short_description": "<p>The Arlo Sculptural Console Table combines natural warmth with a distinctive architectural form. Its elongated wooden top features softly rounded edges, supported by a bold sculptural pedestal with elegant cut-out detailing. The rich wood grain and organic curves create a refined statement piece ideal for contemporary entryways, living spaces, and sophisticated interiors.</p>",
+			"categories": [
+				"console-tables"
+			],
+			"tags": [
+				"Console Table",
+				"Contemporary Furniture",
+				"Entryway Table",
+				"Hallway Console",
+				"Living Room Furniture",
+				"Modern Console Table",
+				"Sculptural Console",
+				"Statement Furniture",
+				"Wood Furniture",
+				"Wooden Console Table"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Arlo-Sculptural-Console-Table-1.webp",
+				"2026/09/Arlo-Sculptural-Console-Table-front-1.webp",
+				"2026/09/Arlo-Sculptural-Console-Table-close-up-1.webp",
+				"2026/09/Arlo-Sculptural-Console-Table-side-1.webp"
+			],
+			"model": "2026/09/Arlo_Console_Table_v4.glb",
+			"details": []
+		},
+		{
+			"name": "Milano Curved Panel Bed",
+			"slug": "milano-curved-panel-bed",
+			"sku": "BD-03",
+			"regular_price": "65000",
+			"sale_price": "55000",
+			"description": "<p>The Milano Curved Panel Bed brings a soft, contemporary presence to the bedroom with its generously proportioned split-panel headboard and rounded edges. Textured ivory upholstery creates a warm, inviting finish, while the subtle central metallic detailing adds a refined accent. Its low-profile upholstered base and clean silhouette make it ideal for modern luxury interiors.</p>",
+			"short_description": "<p>The Milano Curved Panel Bed brings a soft, contemporary presence to the bedroom with its generously proportioned split-panel headboard and rounded edges. Textured ivory upholstery creates a warm, inviting finish, while the subtle central metallic detailing adds a refined accent. Its low-profile upholstered base and clean silhouette make it ideal for modern luxury interiors.</p>",
+			"categories": [
+				"beds"
+			],
+			"tags": [
+				"Bed",
+				"Bedroom Furniture",
+				"Contemporary Bed",
+				"Curved Headboard",
+				"Ivory Bed",
+				"Low Profile Bed",
+				"Luxury Bed",
+				"Modern Bed",
+				"Panel Headboard",
+				"Upholstered Bed"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Milano-Curved-Panel-Bed.webp",
+				"2026/09/Milano-Curved-Panel-Bed-front.webp",
+				"2026/09/Milano-Curved-Panel-Bed-side.webp",
+				"2026/09/Milano-Curved-Panel-Bed-side-2.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Valencia Geometric Bed",
+			"slug": "valencia-geometric-bed",
+			"sku": "BD-02",
+			"regular_price": "68000",
+			"sale_price": "58000",
+			"description": "<p>The Valencia Geometric Bed makes a striking statement with its oversized upholstered headboard and distinctive faceted panel design. The geometric detailing creates depth and visual interest, while the soft neutral upholstery and subtle metallic accents give the piece a refined contemporary character. Designed as a luxurious focal point for sophisticated modern bedrooms.</p>",
+			"short_description": "<p>The Valencia Geometric Bed makes a striking statement with its oversized upholstered headboard and distinctive faceted panel design. The geometric detailing creates depth and visual interest, while the soft neutral upholstery and subtle metallic accents give the piece a refined contemporary character. Designed as a luxurious focal point for sophisticated modern bedrooms.</p>",
+			"categories": [
+				"beds"
+			],
+			"tags": [
+				"Bed",
+				"Bedroom Furniture",
+				"Contemporary Bedroom",
+				"Geometric Bed",
+				"Geometric Headboard",
+				"Luxury Bed",
+				"Modern Bed",
+				"Statement Headboard",
+				"Upholstered Bed"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Valencia-Geometric-Bed.webp",
+				"2026/09/Valencia-Geometric-front.webp",
+				"2026/09/Valencia-Geometric-side.webp",
+				"2026/09/Valencia-Geometric-side-2.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Aveline Panel Bed",
+			"slug": "aveline-panel-bed",
+			"sku": "BD-01",
+			"regular_price": "62000",
+			"sale_price": "53000",
+			"description": "<p>The Aveline Panel Bed creates a refined bedroom focal point with its expansive upholstered headboard and clean architectural proportions. Vertical channel detailing adds depth and rhythm to the soft profile, while integrated bedside units extend the composition for a cohesive, contemporary look. A sophisticated design suited to calm, modern and elegantly styled bedrooms.</p>",
+			"short_description": "<p>The Aveline Panel Bed creates a refined bedroom focal point with its expansive upholstered headboard and clean architectural proportions. Vertical channel detailing adds depth and rhythm to the soft profile, while integrated bedside units extend the composition for a cohesive, contemporary look. A sophisticated design suited to calm, modern and elegantly styled bedrooms.</p>",
+			"categories": [
+				"beds"
+			],
+			"tags": [
+				"Bed",
+				"Bedroom Furniture",
+				"Channel Headboard",
+				"Contemporary Bed",
+				"Modern Bed",
+				"Modern Bedroom",
+				"Panel Bed",
+				"Statement Headboard",
+				"Upholstered Bed"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Aveline-Panel-Bed.webp",
+				"2026/09/Aveline-Panel-Bed-close-up-2.webp",
+				"2026/09/Aveline-Panel-Bed-close-up.webp",
+				"2026/09/Aveline-Panel-Bed-side.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Nola Contour Arm Chair",
+			"slug": "nola-contour-arm-chair",
+			"sku": "AC-03",
+			"regular_price": "30000",
+			"sale_price": "25500",
+			"description": "<p>The Nola Contour Arm Chair combines a softly curved inner seat with a contrasting sculpted outer shell for a clean, contemporary expression. Its flowing back and integrated arms create an inviting profile, while the slim tapered legs keep the overall form visually light. A versatile statement chair for modern living rooms, lounges, bedrooms and refined interior spaces.</p>",
+			"short_description": "<p>The Nola Contour Arm Chair combines a softly curved inner seat with a contrasting sculpted outer shell for a clean, contemporary expression. Its flowing back and integrated arms create an inviting profile, while the slim tapered legs keep the overall form visually light. A versatile statement chair for modern living rooms, lounges, bedrooms and refined interior spaces.</p>",
+			"categories": [
+				"arm-chairs"
+			],
+			"tags": [
+				"Accent Chair",
+				"Arm Chair",
+				"Contemporary Chair",
+				"Contour Arm Chair",
+				"Curved Chair",
+				"Lounge Chair",
+				"Modern Furniture",
+				"Statement Seating",
+				"Upholstered Chair"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Nola-Contour-Arm-Chair.webp",
+				"2026/09/Nola-Contour-Arm-Chair-side.webp",
+				"2026/09/Nola-Contour-Arm-Chair-close-up.webp",
+				"2026/09/Nola-Contour-Arm-Chair-front.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Orion Frame Arm Chair",
+			"slug": "orion-frame-arm-chair",
+			"sku": "AC-02",
+			"regular_price": "35000",
+			"sale_price": "29500",
+			"description": "<p>The Orion Frame Arm Chair balances a bold upholstered form with crisp architectural detailing. Its curved back and structured arms create an inviting silhouette, while the exposed metallic-tone frame wraps around the sides to add contrast and definition. A distinctive accent chair suited to contemporary living rooms, lounges and sophisticated interior settings.</p>",
+			"short_description": "<p>The Orion Frame Arm Chair balances a bold upholstered form with crisp architectural detailing. Its curved back and structured arms create an inviting silhouette, while the exposed metallic-tone frame wraps around the sides to add contrast and definition. A distinctive accent chair suited to contemporary living rooms, lounges and sophisticated interior settings.</p>",
+			"categories": [
+				"arm-chairs"
+			],
+			"tags": [
+				"Accent Chair",
+				"Arm Chair",
+				"Contemporary Arm Chair",
+				"Curved Back Chair",
+				"Lounge Chair",
+				"Metal Frame Chair",
+				"Modern Furniture",
+				"Statement Chair",
+				"Upholstered Chair"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Orion-Frame-Arm-Chair.webp",
+				"2026/09/Orion-Frame-Arm-Chair-front.webp",
+				"2026/09/Orion-Frame-Arm-Chair-back.webp",
+				"2026/09/Orion-Frame-Arm-Chair-close-up.webp"
+			],
+			"model": "2026/09/Orion-Frame-Arm-Chair.glb",
+			"details": []
+		},
+		{
+			"name": "Luma Curved Arm Chair",
+			"slug": "luma-curved-arm-chair",
+			"sku": "AC-01",
+			"regular_price": "32000",
+			"sale_price": "27000",
+			"description": "<p>The Luma Curved Arm Chair features a sculptural wraparound silhouette designed to create an inviting and contemporary presence. Its rounded seat and sweeping arms form a smooth, cohesive profile, while the slender metallic-tone frame introduces a refined contrast beneath the upholstered body. An elegant accent piece for living rooms, lounges, bedrooms and modern interior settings.</p>",
+			"short_description": "<p>The Luma Curved Arm Chair features a sculptural wraparound silhouette designed to create an inviting and contemporary presence. Its rounded seat and sweeping arms form a smooth, cohesive profile, while the slender metallic-tone frame introduces a refined contrast beneath the upholstered body. An elegant accent piece for living rooms, lounges, bedrooms and modern interior settings.</p>",
+			"categories": [
+				"arm-chairs"
+			],
+			"tags": [
+				"Accent Chair",
+				"Arm Chair",
+				"Contemporary Chair",
+				"Curved Arm Chair",
+				"Living Room Chair",
+				"Lounge Chair",
+				"Modern Furniture",
+				"Sculptural Seating",
+				"Upholstered Chair"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Luma-Curved-Arm-Chair.webp",
+				"2026/09/Luma-Curved-Arm-Chair-front.webp",
+				"2026/09/Luma-Curved-Arm-Chair-close-up.webp",
+				"2026/09/Luma-Curved-Arm-Chair-side.webp"
+			],
+			"model": "2026/09/AC-01_Luma_web_final_v7.glb",
+			"details": []
+		},
+		{
+			"name": "Celeste Quilted Dining Chair",
+			"slug": "celeste-quilted-dining-chair",
+			"sku": "DC-03",
+			"regular_price": "15000",
+			"sale_price": "12500",
+			"description": "<p>The Celeste Quilted Dining Chair brings an elegant, tailored character to the dining space. Its high-back silhouette flows into gently curved sides, while diamond-pattern stitching and subtle metallic-tone detailing add visual distinction. The cushioned seat and slender contrasting legs complete its polished profile, making it a refined choice for contemporary and sophisticated dining interiors.</p>",
+			"short_description": "<p>The Celeste Quilted Dining Chair brings an elegant, tailored character to the dining space. Its high-back silhouette flows into gently curved sides, while diamond-pattern stitching and subtle metallic-tone detailing add visual distinction. The cushioned seat and slender contrasting legs complete its polished profile, making it a refined choice for contemporary and sophisticated dining interiors.</p>",
+			"categories": [
+				"dining-chairs"
+			],
+			"tags": [
+				"Contemporary Chair",
+				"Dining Chair",
+				"Elegant Dining Furniture",
+				"High Back Chair",
+				"Modern Dining Chair",
+				"Quilted Dining Chair",
+				"Statement Chair",
+				"Upholstered Dining Chair"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Celeste-Quilted-Dining-Chair-front-1.webp",
+				"2026/09/Celeste-Quilted-Dining-Chair-back-1.webp",
+				"2026/09/Celeste-Quilted-Dining-Chair-close-up-1.webp",
+				"2026/09/Celeste-Quilted-Dining-Chair-side-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Valora Signature Dining Chair",
+			"slug": "valora-signature-dining-chair",
+			"sku": "DC-02",
+			"regular_price": "18000",
+			"sale_price": "15000",
+			"description": "<p>The Valora Signature Dining Chair blends graceful curves with distinctive detailing for an elevated dining aesthetic. Its upholstered seat and sweeping back profile are framed by a smooth contrasting outer shell, while metallic-tone accents at the back and leg tips add a refined finishing touch. Designed to bring a sophisticated presence to contemporary and elegant dining spaces.</p>",
+			"short_description": "<p>The Valora Signature Dining Chair blends graceful curves with distinctive detailing for an elevated dining aesthetic. Its upholstered seat and sweeping back profile are framed by a smooth contrasting outer shell, while metallic-tone accents at the back and leg tips add a refined finishing touch. Designed to bring a sophisticated presence to contemporary and elegant dining spaces.</p>",
+			"categories": [
+				"dining-chairs"
+			],
+			"tags": [
+				"Contemporary Dining Chair",
+				"Dining Chair",
+				"Elegant Dining Furniture",
+				"High Back Chair",
+				"Luxury Dining Chair",
+				"Modern Dining Furniture",
+				"Statement Chair",
+				"Upholstered Chair"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Valora-Signature-Dining-Chair-front-1.webp",
+				"2026/09/Valora-Signature-Dining-Chair-side-1.webp",
+				"2026/09/Valora-Signature-Dining-Chair-side-2.webp",
+				"2026/09/Valora-Signature-Dining-Chair-back-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Aurelia Dining Chair",
+			"slug": "aurelia-dining-chair",
+			"sku": "DC-01",
+			"regular_price": "16000",
+			"sale_price": "13500",
+			"description": "<p>The Aurelia Dining Chair combines a sleek upholstered seat with a sculpted high-back profile for a refined contemporary look. Its warm wood-look frame is complemented by subtle metallic-tone accents, creating an elegant contrast that adds character without overwhelming the space. A sophisticated seating choice for modern dining rooms and statement interiors.</p>",
+			"short_description": "<p>The Aurelia Dining Chair combines a sleek upholstered seat with a sculpted high-back profile for a refined contemporary look. Its warm wood-look frame is complemented by subtle metallic-tone accents, creating an elegant contrast that adds character without overwhelming the space. A sophisticated seating choice for modern dining rooms and statement interiors.</p>",
+			"categories": [
+				"dining-chairs"
+			],
+			"tags": [
+				"Contemporary Dining Chair",
+				"Dining Chair",
+				"Elegant Dining Furniture",
+				"High Back Chair",
+				"Modern Dining Chair",
+				"Modern Furniture",
+				"Upholstered Chair",
+				"Wood Look Chair"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Aurelia-Dining-Chair-front-1.webp",
+				"2026/09/Aurelia-Dining-Chair-back-1.webp",
+				"2026/09/Aurelia-Dining-Chair-side-1.webp",
+				"2026/09/Aurelia-Dining-Chair-close-up-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Soren Lounge Sofa",
+			"slug": "soren-lounge-sofa",
+			"sku": "SS-03",
+			"regular_price": "65000",
+			"sale_price": "55000",
+			"description": "<p>The Soren Lounge Sofa is defined by its low-profile silhouette, generous proportions and layered cushion arrangement. Broad seating creates an inviting, relaxed feel, while the structured outer frame gives the design a clean architectural edge. Its understated contemporary character makes it a versatile centrepiece for spacious living rooms, lounges and modern interiors.</p>",
+			"short_description": "<p>The Soren Lounge Sofa is defined by its low-profile silhouette, generous proportions and layered cushion arrangement. Broad seating creates an inviting, relaxed feel, while the structured outer frame gives the design a clean architectural edge. Its understated contemporary character makes it a versatile centrepiece for spacious living rooms, lounges and modern interiors.</p>",
+			"categories": [
+				"sofa-sets"
+			],
+			"tags": [
+				"Contemporary Sofa",
+				"Living Room Furniture",
+				"Lounge Sofa",
+				"Low Profile Sofa",
+				"Modern Furniture",
+				"Modern Sofa",
+				"Sofa Set",
+				"Upholstered Sofa",
+				"Wide Sofa"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Soren-Lounge-Sofa-front-1.webp",
+				"2026/09/Soren-Lounge-Sofa-close-up-1.webp",
+				"2026/09/Soren-Lounge-Sofa-side-1.webp",
+				"2026/09/Soren-Lounge-Sofa-back-1.webp"
+			],
+			"model": "",
+			"details": []
+		},
+		{
+			"name": "Elara Sculpted Sofa",
+			"slug": "elara-sculpted-sofa",
+			"sku": "SS-02",
+			"regular_price": "60000",
+			"sale_price": "51000",
+			"description": "<p>The Elara Sculpted Sofa makes a bold statement through its fluid silhouette and generously rounded form. The sweeping seat flows naturally into curved wraparound sides, creating a soft architectural profile, while the slim metallic-tone base adds an elegant finishing detail. Designed for contemporary living spaces, its distinctive shape brings a refined, gallery-inspired presence to the room.</p>",
+			"short_description": "<p>The Elara Sculpted Sofa makes a bold statement through its fluid silhouette and generously rounded form. The sweeping seat flows naturally into curved wraparound sides, creating a soft architectural profile, while the slim metallic-tone base adds an elegant finishing detail. Designed for contemporary living spaces, its distinctive shape brings a refined, gallery-inspired presence to the room.</p>",
+			"categories": [
+				"sofa-sets"
+			],
+			"tags": [
+				"Contemporary Sofa",
+				"Curved Sofa",
+				"Living Room Furniture",
+				"Modern Sofa",
+				"Sculptural Sofa",
+				"Sofa Set",
+				"Statement Furniture",
+				"Upholstered Sofa"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Elara-Sculpted-Sofa.webp",
+				"2026/09/Elara-Sculpted-Sofa-front-1.webp",
+				"2026/09/Elara-Sculpted-Sofa-close-up-1.webp",
+				"2026/09/Elara-Sculpted-Sofa-side-1.webp"
+			],
+			"model": "",
+			"details": [
+				{
+					"title": "Description",
+					"text": "The Elara Sculpted Sofa combines soft, organic curves with a refined contemporary silhouette. Its rounded form and generously cushioned profile create a relaxed, inviting presence while maintaining a clean, sculptural look.\nDesigned for modern living spaces, Elara offers comfortable everyday seating with a statement shape that works well in both minimalist and more expressive interiors."
+				},
+				{
+					"title": "Dimensions",
+					"text": "Overall: 240 cm W × 100 cm D × 76 cm H\nSeat Height: 43 cm\nSeat Depth: 62 cm\nArm Height: 61 cm\nSeating Capacity: 3 people\nProduct Weight: Approx. 72 kg"
+				},
+				{
+					"title": "Material and Finish",
+					"text": "Frame: Solid timber and engineered hardwood\nUpholstery: Premium textured fabric blend\nSeat Filling: High-density foam with soft fibre wrap\nBack Cushions: Fibre and foam blend\nBase: Concealed timber support frame\nFinish: Soft-touch textured upholstery with a matte appearance\nMinor variations in fabric texture and tone may occur between production batches.\nDelivery & Returns\nDelivery:\nStandard furniture delivery is available to selected metropolitan and regional locations. Please allow approximately 3–5 weeks for delivery, depending on stock availability and destination.\nDue to the size of the sofa, two-person delivery may be required. Minimal assembly may be necessary on arrival.\nReturns:\nEligible unused items may be returned within 14 days of delivery, provided they are in their original condition and packaging.\nDelivery and return shipping charges are non-refundable. Made-to-order, customised and clearance products are excluded from change-of-mind returns.\nPlease inspect the sofa upon delivery and report any damage or manufacturing faults within 48 hours."
+				}
+			]
+		},
+		{
+			"name": "Arden Contemporary Sofa",
+			"slug": "arden-contemporary-sofa",
+			"sku": "SS-01",
+			"regular_price": "55000",
+			"sale_price": "47000",
+			"description": "<p>The Arden Contemporary Sofa pairs a warm, inviting profile with clean modern detailing. Its generously cushioned seat and backrest are framed by softly rounded arms, while slim elevated legs and contrasting side panels give the design a lighter, more refined presence. A sophisticated choice for modern living rooms, lounges and thoughtfully styled interiors.</p>",
+			"short_description": "<p>The Arden Contemporary Sofa pairs a warm, inviting profile with clean modern detailing. Its generously cushioned seat and backrest are framed by softly rounded arms, while slim elevated legs and contrasting side panels give the design a lighter, more refined presence. A sophisticated choice for modern living rooms, lounges and thoughtfully styled interiors.</p>",
+			"categories": [
+				"sofa-sets"
+			],
+			"tags": [
+				"Contemporary Furniture",
+				"Contemporary Sofa",
+				"Living Room Furniture",
+				"Modern Sofa",
+				"Sofa Set",
+				"Statement Sofa",
+				"Tan Sofa",
+				"Upholstered Sofa"
+			],
+			"in_stock": true,
+			"images": [
+				"2026/09/Arden-Contemporary-Sofa-2.webp",
+				"2026/09/Arden-Contemporary-Sofa-close-up-1.webp",
+				"2026/09/Arden-Contemporary-Sofa-side-1.webp",
+				"2026/09/Arden-Contemporary-Sofa-back-1.webp"
+			],
+			"model": "2026/09/Arden-Contemporary-Sofa.glb",
+			"details": [
+				{
+					"title": "Description",
+					"text": "The Arden Contemporary Sofa combines a clean, modern silhouette with generous comfort. Softly structured cushions, balanced proportions and refined detailing give the sofa a relaxed yet sophisticated character suited to contemporary living spaces.\nDesigned for everyday lounging and entertaining, Arden offers supportive seating while maintaining a streamlined appearance that works beautifully in both minimalist and layered interiors."
+				},
+				{
+					"title": "Dimensions",
+					"text": "Overall: 230 cm W × 95 cm D × 78 cm H\nSeat Height: 44 cm\nSeat Depth: 60 cm\nArm Height: 62 cm\nSeating Capacity: 3 people\nProduct Weight: Approx. 68 kg\nDimensions are approximate and may vary slightly between pieces."
+				},
+				{
+					"title": "Material and Finish",
+					"text": "Frame: Solid timber and engineered hardwood\nUpholstery: Premium woven polyester blend\nSeat Filling: High-density foam with fibre wrap\nBack Cushions: Soft fibre-filled cushioning\nLegs: Solid timber\nLeg Finish: Dark walnut\nUpholstery Finish: Soft textured weave with a matte appearance\nMinor variations in fabric texture and tone may occur between production batches."
+				},
+				{
+					"title": "Delivery & Returns",
+					"text": "Delivery:\nStandard furniture delivery is available to selected metropolitan and regional locations. Please allow approximately 3–5 weeks for delivery, depending on stock availability and destination.\nDue to the size of the sofa, two-person delivery may be required. Minimal assembly, such as attaching the legs, may be necessary.\nReturns:\nEligible unused items may be returned within 14 days of delivery, provided they remain in their original condition and packaging.\nDelivery and return shipping charges are non-refundable. Made-to-order, customised and clearance items are excluded from change-of-mind returns.\nPlease inspect the sofa upon delivery and report any damage or manufacturing faults within 48 hours."
+				}
+			]
+		}
+	],
+	"posts": [
+		{
+			"title": "Create a Dining Space Everyone Will Love",
+			"slug": "create-a-dining-space-everyone-will-love",
+			"date": "2026-10-20 11:01:58",
+			"content": "<p style=\"font-size: 18px; color: #1e1e23; line-height: 28px;\">Bring Comfort and Character to Every Meal</p>\n<p>A dining area is one of the most important spaces in a home because it brings people together for everyday meals, conversations, celebrations, and memorable occasions. Creating a dining space that feels comfortable and inviting begins with choosing furniture that combines practicality with beautiful design. Furnishow offers furniture that can help you create a dining environment that feels refined while remaining comfortable for everyday use. The dining table naturally becomes the centre of the room, so its size, shape, material, and proportions should work well with the available space. Dining chairs are equally important because comfort can make a significant difference when people spend extended time around the table. Beyond the main furniture pieces, lighting, decorative accessories, storage, and surrounding colours can help complete the overall atmosphere.</p>\n<blockquote><p>Make Every Gathering More Memorable</p></blockquote>\n<p>A thoughtfully designed dining space can become one of the most enjoyable areas of your home. Whether you are hosting a dinner with friends or enjoying a quiet meal with family, comfortable furniture creates an environment where people naturally want to stay longer. Furnishow helps you create this atmosphere with furniture that brings together design, comfort, and functionality. From elegant dining tables to distinctive chairs and complementary accents, every element can contribute to a dining room that feels welcoming, stylish, and ready for memorable moments.</p>",
+			"excerpt": "",
+			"categories": [
+				"Italian Furniture",
+				"Luxury Furniture",
+				"Modern Furniture"
+			],
+			"tags": [
+				"Antique Dining Furniture",
+				"Dining Room Ideas",
+				"Elegant Furniture",
+				"Modern Dining"
+			],
+			"image": "2017/06/Blog-3.webp"
+		},
+		{
+			"title": "How to Choose the Perfect Sofa for Your Living Room",
+			"slug": "how-to-choose-the-perfect-sofa-for-your-living-room",
+			"date": "2026-10-10 18:03:40",
+			"content": "<p style=\"font-size: 18px; color: #1e1e23; line-height: 28px;\">Comfort, Style, and Proportion Matter</p>\n<p>The sofa is often the centrepiece of a living room, which makes choosing the right one an important part of creating a comfortable and beautiful home. A sofa needs to complement the size and layout of your room while providing enough comfort for everyday relaxation, family time, and entertaining guests. Before choosing a design, consider the available space, the number of people who will regularly use it, and the overall style of your interior. Furnishow brings together furniture that combines contemporary design with practical comfort, helping you find pieces that work naturally within your living environment. The colour and material of a sofa can also have a major impact on the atmosphere of a room. Neutral tones can create a calm and timeless appearance, while richer colours and distinctive shapes can introduce personality and become a focal point. It is equally important to consider the furniture surrounding the sofa, including coffee tables, chairs, rugs, lighting, and decorative pieces. When these elements work together, the result is a living room that feels balanced rather than overcrowded. A thoughtfully selected sofa can provide more than comfortable seating; it can establish the character of your entire living space and create the perfect setting for quiet evenings, conversations, gatherings, and everyday moments.</p>\n<blockquote><p>Build the Perfect Living Room Around Your Sofa</p></blockquote>\n<p>Once you have selected your sofa, the surrounding furniture can help complete the room. A well proportioned coffee table, complementary chairs, soft furnishings, and carefully selected lighting can create a balanced environment. Furnishow furniture allows you to combine different pieces while maintaining a cohesive interior style. Think about movement around the room and leave enough space between furniture pieces for comfortable use. With the right combination of comfort, proportion, and design, your living room can become a welcoming space for relaxing, entertaining, and enjoying everyday moments.</p>",
+			"excerpt": "",
+			"categories": [
+				"Italian Furniture",
+				"Luxury Furniture",
+				"Modern Furniture"
+			],
+			"tags": [
+				"Antique Style",
+				"Living Room Furniture",
+				"Luxury Interiors",
+				"Modern Sofas"
+			],
+			"image": "2017/06/Blog-1.webp"
+		},
+		{
+			"title": "Small Details That Make a Big Difference",
+			"slug": "small-details-that-make-a-big-difference",
+			"date": "2026-09-24 18:00:45",
+			"content": "<p style=\"font-size: 18px; color: #1e1e23; line-height: 28px;\">Complete Your Interior with Thoughtful Furniture Choices</p>\n<p>Creating a beautiful home is not always about making dramatic changes. Often, the smallest furniture and décor choices can have the biggest impact on how a room feels. A carefully selected chair, side table, console, lamp, or decorative accent can introduce texture, contrast, warmth, and personality without changing the entire space. Furnishow believes that every detail contributes to the character of a home, which is why thoughtful furniture selection can make an interior feel more complete and intentional. When styling a room, consider how different materials, shapes, colours, and finishes interact with one another. A combination of natural wood, soft upholstery, refined metal, and subtle decorative elements can create depth while maintaining a clean and sophisticated appearance.</p>\n<blockquote><p>Create Balance Through Simplicity</p></blockquote>\n<p>A polished interior does not need to be filled with furniture and accessories. Sometimes, a carefully selected statement piece can have more impact than several smaller additions. Furnishow pieces can help introduce character while keeping your space balanced and functional. Give important furniture pieces enough room to stand out, choose accents that complement rather than compete, and focus on creating an atmosphere that feels comfortable to you. With thoughtful choices, even simple changes can make your home feel more refined, welcoming, and complete.</p>",
+			"excerpt": "",
+			"categories": [
+				"Antique Furniture",
+				"Interior Design",
+				"Modern Furniture"
+			],
+			"tags": [
+				"Antique Décor",
+				"Furniture Accents",
+				"Interior Styling",
+				"Modern Home Décor"
+			],
+			"image": "2017/06/Small-Details-That-Make-a-Big-Difference.webp"
+		},
+		{
+			"title": "Transform Your Home with Timeless Furniture",
+			"slug": "transform-your-home-with-timeless-furniture",
+			"date": "2026-09-09 18:06:34",
+			"content": "<p style=\"font-size: 18px; color: #1e1e23; line-height: 28px;\">Thoughtful Pieces for Beautiful Everyday Living</p>\n<p>Your home should be more than just a collection of rooms. It should be a space that reflects your personality, your lifestyle, and the way you love to live. The right furniture can completely transform an interior by bringing together comfort, functionality, and visual character. At Furnishow, we believe that beautifully designed furniture should feel just as good as it looks. From elegant sofas and comfortable lounge chairs to refined dining tables, stylish beds, practical storage solutions, and carefully selected accents, every piece can play an important role in creating a home that feels complete. When choosing furniture, it is important to consider more than appearance. Proportion, material, comfort, colour, and functionality all contribute to how a piece works within your space. A well selected furniture collection can create balance throughout a room while giving you the freedom to express your individual style. Whether you are furnishing a new home, updating a single room, or simply looking for a statement piece, Furnishow offers furniture designed to bring lasting style and comfort into everyday living. With thoughtful choices and a focus on quality, your home can become a place that feels welcoming, sophisticated, and truly yours.</p>\n<blockquote><p>Designing a Space That Feels Like Home</p></blockquote>\n<p>The most beautiful interiors are often those that feel natural, comfortable, and personal. Rather than following every passing trend, consider furniture that complements your lifestyle and can remain appealing over time. Furnishow makes it easier to build a cohesive interior by combining elegant designs with practical functionality. By carefully selecting furniture that works together in terms of colour, scale, materials, and proportions, you can create a space that feels sophisticated without losing its warmth. The result is a home that looks beautiful while remaining comfortable enough for everyday life.</p>",
+			"excerpt": "",
+			"categories": [
+				"Antique Furniture",
+				"Luxury Furniture",
+				"Modern Furniture"
+			],
+			"tags": [
+				"Antique Furniture",
+				"Elegant Home",
+				"Modern Furniture",
+				"Timeless Interiors"
+			],
+			"image": "2017/06/Blog-2.webp"
+		}
+	],
+	"pages": [
+		{
+			"title": "Terms & Conditions",
+			"slug": "terms-and-conditions",
+			"content": "<p class=\"wp-block-paragraph\"><strong>Last Updated: September 18, 2026</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Welcome to Furnishow. These Terms &amp; Conditions govern your use of the Furnishow website and the purchase or use of products and services offered through our website.</p>\n\n\n\n<p class=\"wp-block-paragraph\">By accessing or using our website, you agree to comply with these Terms &amp; Conditions. Please read them carefully before using the website or placing an order.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>1. About Furnishow</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow is an online furniture store providing furniture and related products for residential and commercial spaces.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Our website allows visitors to browse products, view product information, contact us, and where available, purchase products through the website.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>2. Use of Our Website</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">You agree to use the Furnishow website only for lawful purposes and in a manner that does not interfere with the operation, security, or availability of the website.</p>\n\n\n\n<p class=\"wp-block-paragraph\">You must not attempt to gain unauthorized access to any portion of the website, introduce malicious software, interfere with website functionality, misuse website content, or use the website for fraudulent or unlawful purposes.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We reserve the right to restrict or terminate access to the website where we reasonably believe these Terms &amp; Conditions have been violated.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>3. Product Information</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We make reasonable efforts to ensure that product descriptions, photographs, dimensions, specifications, colors, prices, and other product information displayed on our website are accurate and helpful.</p>\n\n\n\n<p class=\"wp-block-paragraph\">However, product images may appear slightly different depending on your device, screen settings, lighting, photography, or other factors. Certain natural materials, finishes, fabrics, wood grains, and handmade characteristics may also vary from product images.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow does not guarantee that every product image or description will always be completely identical to the physical product.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>4. Product Availability</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Products displayed on the website may be subject to availability.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A product appearing on the website does not necessarily guarantee that it will remain available at the time you attempt to purchase it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We reserve the right to modify product availability, discontinue products, limit quantities, or remove products from the website at any time.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>5. Prices and Payments</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Product prices displayed on the website are subject to change without prior notice.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We make reasonable efforts to display accurate pricing information. However, if an obvious pricing or technical error occurs, Furnishow reserves the right to correct the error.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Where an order has been affected by an obvious pricing error, we may contact you before processing the order or cancel the affected order where appropriate.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Payment methods available on the website may vary. Orders may be subject to payment authorization before they are confirmed.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>6. Orders</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Submitting an order through the website does not necessarily mean that the order has been finally accepted.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We reserve the right to accept, decline, limit, or cancel an order where necessary, including situations involving product availability, pricing errors, payment problems, suspected fraudulent activity, or inaccurate customer information.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If an order is cancelled after payment has been received, any applicable refund will be processed according to the relevant payment method and applicable refund procedures.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>7. Shipping and Delivery</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Shipping and delivery availability may vary depending on the product, destination, order size, and other circumstances.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Estimated delivery times are provided as general guidance and may change due to circumstances beyond our reasonable control, including transportation delays, weather conditions, supplier delays, holidays, or other logistical issues.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Customers are responsible for providing accurate delivery information. Furnishow cannot be responsible for delays or failed deliveries resulting from incorrect or incomplete information supplied by the customer.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>8. Returns and Refunds</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Returns, exchanges, cancellations, and refunds are subject to Furnishow&#8217;s applicable return and refund policies.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Certain products may be subject to specific conditions because of their size, customization, condition, or other characteristics.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Before returning a product, customers should contact Furnishow to confirm the applicable procedure and requirements.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Products returned without following the applicable return procedure may not be accepted.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>9. Damaged or Incorrect Products</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">If you receive a product that appears damaged, defective, or different from what you ordered, please contact Furnishow as soon as reasonably possible.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We may request photographs, order information, delivery information, or other details to investigate the issue and determine the appropriate resolution.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The available resolution may depend on the nature of the issue and the applicable return or replacement policy.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>10. Intellectual Property</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">All content displayed on the Furnishow website, including text, photographs, graphics, logos, designs, layouts, product descriptions, icons, videos, and other materials, may be protected by applicable intellectual property laws.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Unless expressly permitted, you may not reproduce, copy, modify, distribute, publish, sell, or commercially exploit Furnishow website content without appropriate authorization.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>11. User Submitted Content</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">If you submit reviews, comments, photographs, testimonials, feedback, or other content to Furnishow, you are responsible for ensuring that the content is accurate and that you have the necessary rights to submit it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">You should not submit content that is unlawful, misleading, abusive, defamatory, invasive of another person&#8217;s privacy, or infringing upon intellectual property rights.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow reserves the right to remove content that violates these requirements or is otherwise inappropriate for the website.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>12. Third Party Links</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Our website may contain links to third party websites or services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">These links may be provided for convenience or additional information. Furnishow does not control third party websites and is not responsible for their content, availability, policies, products, or services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Your use of third party websites is subject to the terms and policies of those websites.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>13. Website Availability</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We aim to keep the Furnishow website available and functioning properly. However, we cannot guarantee that the website will always be available, uninterrupted, error free, or completely secure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The website may occasionally be unavailable because of maintenance, technical problems, updates, hosting issues, or circumstances outside our reasonable control.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>14. Limitation of Liability</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">To the extent permitted by applicable law, Furnishow will not be responsible for losses resulting from circumstances beyond our reasonable control, interruptions to website availability, third party services, unauthorized access, or other events that cannot reasonably be prevented.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nothing in these Terms &amp; Conditions is intended to exclude or limit any rights or protections that cannot legally be excluded or limited under applicable law.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>15. Changes to These Terms</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow may update these Terms &amp; Conditions from time to time.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Updated terms will be posted on this page, and the “Last Updated” date may be changed accordingly.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Your continued use of the website after updated Terms &amp; Conditions are posted constitutes your continued use of the website subject to the updated terms, to the extent permitted by applicable law.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>16. Governing Law</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">These Terms &amp; Conditions shall be interpreted and applied according to the laws applicable to Furnishow and the relevant transaction, subject to any mandatory consumer protection or other applicable legal requirements.</p>"
+		},
+		{
+			"title": "Privacy Policy",
+			"slug": "privacy-policy",
+			"content": "<h2 class=\"wp-block-heading\"><strong>Last Updated: September 18, 2026</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">At Furnishow, we respect your privacy and are committed to protecting the personal information you provide when you visit our website, browse our products, contact us, or make a purchase. This Privacy Policy explains what information we may collect, how we use it, how we protect it, and the choices available to you.</p>\n\n\n\n<p class=\"wp-block-paragraph\">By using the Furnishow website, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with any part of this policy, please discontinue use of the website.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>1. Information We Collect</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We may collect information that you voluntarily provide when interacting with Furnishow. This may include your name, email address, telephone number, billing information, shipping information, account details, and any information you provide through contact forms, inquiries, reviews, or other communications.</p>\n\n\n\n<p class=\"wp-block-paragraph\">When you browse our website, certain technical information may also be collected automatically. This can include your IP address, browser type, device information, operating system, pages visited, referring website, approximate location, and information about how you interact with our website.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We collect this information to help us understand how visitors use our website and to improve our services, products, website functionality, and overall customer experience.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>2. How We Use Your Information</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow may use collected information for several legitimate business purposes, including processing and fulfilling orders, responding to customer inquiries, providing customer support, managing customer accounts, improving our products and services, maintaining website functionality, preventing fraudulent or unauthorized activity, and communicating important information regarding purchases or services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Where permitted, we may also use your contact information to send you information about new products, promotions, special offers, or other Furnishow updates. You may choose not to receive promotional communications by following the unsubscribe instructions included in those communications or by contacting us directly.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>3. Product Purchases and Orders</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">When you place an order through our website, we may need to collect information necessary to process that transaction. This can include your name, contact details, billing information, delivery address, and order information.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Payment information may be processed through third party payment providers. Furnishow does not necessarily store complete payment card information on its own servers. Payment providers may process information according to their own privacy policies and security practices.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>4. Cookies and Similar Technologies</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow may use cookies and similar technologies to improve website functionality and provide a better browsing experience.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Cookies can help us remember preferences, maintain shopping cart information, understand website traffic, improve website performance, and provide relevant functionality.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some cookies may be placed by third party services that operate on our website. You can control or disable cookies through your browser settings, although doing so may affect certain website features.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>5. Analytics and Website Improvement</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We may use analytics tools to understand how visitors interact with our website. Information collected through these tools can help us identify popular pages, understand visitor behavior, detect technical problems, and improve the overall website experience.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Analytics information is generally used in an aggregated or statistical manner and is not intended to identify individual visitors unless otherwise permitted or required.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>6. Information Sharing</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow does not sell your personal information simply for the purpose of selling personal information.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We may share necessary information with trusted service providers who assist us in operating our website and business. These may include payment processors, delivery providers, hosting providers, website service providers, analytics providers, communication services, and other vendors who help us provide our services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Information may also be disclosed when reasonably necessary to comply with applicable laws, regulations, legal processes, court orders, governmental requests, or to protect the rights, property, security, and safety of Furnishow, our customers, employees, or others.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>7. Third Party Services</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Our website may contain links to websites, platforms, social media pages, payment services, or other third party services.</p>\n\n\n\n<p class=\"wp-block-paragraph\">When you leave the Furnishow website and interact with a third party service, that service may collect and process information according to its own privacy policy. Furnishow does not control the privacy practices of third party websites and recommends reviewing their applicable policies before providing personal information.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>8. Data Security</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We take reasonable administrative, technical, and organizational measures to protect personal information against unauthorized access, misuse, alteration, disclosure, or destruction.</p>\n\n\n\n<p class=\"wp-block-paragraph\">However, no method of transmitting or storing information electronically can be guaranteed to be completely secure. While we work to protect your information, we cannot guarantee absolute security.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>9. Data Retention</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We retain personal information only for as long as reasonably necessary for the purposes described in this Privacy Policy, including fulfilling orders, providing services, maintaining business records, resolving disputes, complying with legal obligations, and enforcing applicable agreements.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The period for which information is retained may vary depending on the type of information and the reason it was collected.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>10. Children&#8217;s Privacy</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Our website is intended for general audiences and is not specifically directed toward children.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We do not knowingly request or intentionally collect personal information from children in circumstances where such collection is prohibited by applicable law. If you believe that a child has provided personal information to us improperly, please contact us so that we can review and address the matter.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>11. Your Privacy Choices</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Depending on applicable law, you may have rights relating to the personal information we hold about you. These may include requesting access to certain information, requesting correction of inaccurate information, requesting deletion where applicable, or withdrawing consent for certain communications.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Requests can be made by contacting Furnishow using the contact information provided on our website.</p>\n\n\n\n<p class=\"wp-block-paragraph\">We may need to verify your identity before completing certain requests to help protect your information.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>12. Changes to This Privacy Policy</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Furnishow may update this Privacy Policy from time to time to reflect changes in our services, website functionality, business practices, or applicable legal requirements.</p>\n\n\n\n<p class=\"wp-block-paragraph\">When we make changes, we may update the “Last Updated” date displayed at the top of this page. We encourage visitors to review this page periodically.</p>"
+		},
+		{
+			"title": "Order Tracking",
+			"slug": "order-tracking",
+			"content": "[woocommerce_order_tracking]"
+		},
+		{
+			"title": "Blog",
+			"slug": "blog",
+			"content": ""
+		}
+	]
+}
