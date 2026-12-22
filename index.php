@@ -7,47 +7,56 @@
 
 defined( 'ABSPATH' ) || exit;
 
+if ( is_search() ) {
+	/* translators: %s: search query. */
+	$furnishow_title = sprintf( __( 'Results for "%s"', 'furnishow' ), get_search_query( false ) );
+} elseif ( is_archive() ) {
+	$furnishow_title = wp_strip_all_tags( is_category() || is_tag() ? single_term_title( '', false ) : get_the_archive_title() );
+} else {
+	$furnishow_title = is_front_page() ? __( 'Blog', 'furnishow' ) : single_post_title( '', false );
+}
+
 get_header();
 ?>
-<main id="main" class="site-main container">
-	<?php if ( is_search() ) : ?>
-		<header class="page-header">
-			<h1>
+<main id="main" class="site-main site-main--banner">
+	<?php furnishow_page_banner( $furnishow_title, furnishow_setting( 'blog_image' ) ); ?>
+
+	<?php if ( ! is_search() ) : ?>
+		<nav class="blog-categories" aria-label="<?php esc_attr_e( 'Blog categories', 'furnishow' ); ?>">
+			<ul class="container">
+				<li<?php echo is_home() ? ' class="current-cat"' : ''; ?>><a href="<?php echo esc_url( get_post_type_archive_link( 'post' ) ); ?>"><?php esc_html_e( 'All Blog Posts', 'furnishow' ); ?></a></li>
 				<?php
-				/* translators: %s: search query. */
-				printf( esc_html__( 'Search results for "%s"', 'furnishow' ), esc_html( get_search_query( false ) ) );
+				wp_list_categories(
+					array(
+						'title_li' => '',
+						'orderby'  => 'count',
+						'order'    => 'DESC',
+						'number'   => 6,
+						'depth'    => 1,
+					)
+				);
 				?>
-			</h1>
-		</header>
-	<?php elseif ( is_archive() ) : ?>
-		<header class="page-header">
-			<?php
-			the_archive_title( '<h1>', '</h1>' );
-			the_archive_description( '<div class="page-header__description">', '</div>' );
-			?>
-		</header>
-	<?php elseif ( is_home() && ! is_front_page() ) : ?>
-		<header class="page-header">
-			<h1><?php single_post_title(); ?></h1>
-		</header>
-	<?php else : ?>
-		<h1 class="screen-reader-text"><?php bloginfo( 'name' ); ?></h1>
+			</ul>
+		</nav>
 	<?php endif; ?>
 
-	<?php if ( have_posts() ) : ?>
-		<div class="post-grid">
+	<div class="container container--medium blog-layout">
+		<div class="blog__posts">
 			<?php
-			while ( have_posts() ) {
-				the_post();
-				get_template_part( 'template-parts/card' );
+			if ( have_posts() ) {
+				while ( have_posts() ) {
+					the_post();
+					get_template_part( 'template-parts/card', null, array( 'heading' => 'h2' ) );
+				}
+				the_posts_pagination();
+			} else {
+				echo '<p>' . esc_html__( 'Nothing was found here. Try a search.', 'furnishow' ) . '</p>';
+				get_search_form();
 			}
 			?>
 		</div>
-		<?php the_posts_pagination(); ?>
-	<?php else : ?>
-		<p><?php esc_html_e( 'Nothing was found here. Try a search.', 'furnishow' ); ?></p>
-		<?php get_search_form(); ?>
-	<?php endif; ?>
+		<?php get_sidebar(); ?>
+	</div>
 </main>
 <?php
 get_footer();

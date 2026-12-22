@@ -1,0 +1,95 @@
+.fsf-section {
+	margin: 0 0 10px;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+.fsf-section > summary {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 15px;
+	background: #f6f7f7;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.fsf-section > summary::before {
+	content: "+";
+	width: 12px;
+}
+
+.fsf-section[open] > summary::before {
+	content: "\2212";
+}
+
+.fsf-section__title {
+	flex: 1;
+}
+
+.fsf-section__body {
+	padding: 15px;
+}
+
+.fsf-field {
+	margin: 0 0 15px;
+}
+
+.fsf-field > label {
+	display: block;
+	margin-block-end: 5px;
+	font-weight: 600;
+}
+
+.fsf-field input[type="text"],
+.fsf-field textarea,
+.fsf-field select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.fsf-media img {
+	display: block;
+	max-width: 220px;
+	max-height: 140px;
+	background: #ddd;
+}
+
+.fsf-media img[hidden] {
+	display: none;
+}
+
+.fsf-repeater {
+	margin: 0 0 15px;
+	padding: 12px;
+	border: 1px solid #dcdcde;
+}
+
+.fsf-repeater > legend {
+	padding: 0 5px;
+	font-weight: 600;
+}
+
+.fsf-row {
+	margin-block-end: 10px;
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	background: #fbfbfb;
+}
+
+.fsf-row__tools {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+}
+
+.fsf-row__fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 0 20px;
+}
+
+.fsf-row .fsf-field {
+	margin-block-end: 10px;
+}

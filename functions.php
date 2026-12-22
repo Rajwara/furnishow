@@ -7,9 +7,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
-require get_template_directory() . '/inc/setup.php';
-require get_template_directory() . '/inc/enqueue.php';
-require get_template_directory() . '/inc/template-tags.php';
+foreach ( array( 'setup', 'enqueue', 'template-tags', 'fields', 'section-types', 'page-layouts', 'sections', 'settings', 'page-setup', 'enquiries' ) as $furnishow_file ) {
+	require get_template_directory() . '/inc/' . $furnishow_file . '.php';
+}
 
 if ( class_exists( 'WooCommerce' ) ) {
 	require get_template_directory() . '/inc/woocommerce.php';

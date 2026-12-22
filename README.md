@@ -1,25 +1,39 @@
 # Furnishow
 
-A clean custom WordPress theme, ready for WooCommerce. No build step.
+WordPress theme for the Furnishow furniture shop. Plain PHP, CSS and JavaScript: no build step, page builder or paid plugin.
 
-Requires WordPress 6.6+ and PHP 7.4+.
+Needs WordPress 6.6+, PHP 7.4+ and, for the shop, WooCommerce.
 
 ## Install
 
-Put this repository in `wp-content/themes/furnishow`, then activate **Furnishow** in Appearance > Themes.
-Assign menus to the Primary and Footer locations, and set the logo in Appearance > Customize.
+1. Zip the theme folder as `furnishow` and upload it under **Appearance > Themes > Add New > Upload Theme**. Try it on a staging copy first.
+2. Activate it, then open **Furnishow** in the admin menu and press **Use the Furnishow layouts on these pages**. The old page content is kept, and **Undo** brings the old templates back.
+3. Assign your menu under **Appearance > Menus** to "Primary menu". Product categories in a dropdown get a picture preview.
+
+## Edit content
+
+| What | Where |
+| --- | --- |
+| Home 1-4, About, Contact, FAQs, Coming Soon | **Pages**, then open the page. Every section has its own fields, and can be moved or hidden. |
+| Phone, WhatsApp, address, social links, footer, banners, product benefits | **Furnishow** |
+| Messages from the forms | **Furnishow > Enquiries** (also sent by email) |
+| Logo | **Appearance > Customize > Site Identity** |
+| Blog sidebar | **Appearance > Widgets** |
 
 ## Structure
 
 | Path | Purpose |
 | --- | --- |
-| `theme.json` | Design tokens: colours, fonts, sizes, spacing, layout widths |
-| `assets/css/main.css` | Front-end styles, built on the tokens |
-| `assets/js/main.js` | Mobile menu |
-| `inc/setup.php` | Theme supports, menus, widget area |
-| `inc/enqueue.php` | Loads CSS and JS |
-| `inc/template-tags.php` | Output helpers |
-| `inc/woocommerce.php` | Shop integration, loaded only with WooCommerce active |
-| `index.php` | Blog, archives and search results |
-| `singular.php` | Posts and pages |
-| `template-parts/` | Reusable markup |
+| `theme.json` | Colours, fonts and widths |
+| `inc/section-types.php` | The fields of each section |
+| `inc/page-layouts.php` | Which sections each page has, and their starting content |
+| `inc/fields.php` | Shows, cleans and saves fields |
+| `inc/sections.php` | Page templates and the edit screen |
+| `template-parts/sections/` | HTML of each section, one file per type |
+| `assets/css/` | `main.css` everywhere, `sections.css` for section pages, `shop.css` for WooCommerce |
+
+To add a section: describe its fields in `inc/section-types.php`, add `template-parts/sections/{type}.php`, and list it in `inc/page-layouts.php`.
+
+## Fonts
+
+Lato, Poppins and Montez are open source (SIL OFL). **Hatton is a commercial font**: the site owner needs a web licence for it.

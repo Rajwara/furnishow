@@ -30,12 +30,11 @@ function furnishow_setup() {
 	);
 
 	add_theme_support( 'editor-styles' );
-	add_editor_style( 'assets/css/editor.css' );
+	add_editor_style( array( 'assets/css/fonts.css', 'assets/css/editor.css' ) );
 
 	register_nav_menus(
 		array(
 			'primary' => __( 'Primary menu', 'furnishow' ),
-			'footer'  => __( 'Footer menu', 'furnishow' ),
 		)
 	);
 }
@@ -50,14 +49,14 @@ function furnishow_content_width() {
 add_action( 'after_setup_theme', 'furnishow_content_width', 0 );
 
 /**
- * Register widget areas.
+ * Register the blog sidebar.
  */
 function furnishow_widgets_init() {
 	register_sidebar(
 		array(
-			'name'          => __( 'Footer', 'furnishow' ),
-			'id'            => 'footer',
-			'description'   => __( 'Widgets shown in columns in the footer.', 'furnishow' ),
+			'name'          => __( 'Blog sidebar', 'furnishow' ),
+			'id'            => 'blog',
+			'description'   => __( 'Shown next to blog posts. While empty, the theme shows search, recent posts, categories and tags.', 'furnishow' ),
 			'before_widget' => '<section id="%1$s" class="widget %2$s">',
 			'after_widget'  => '</section>',
 			'before_title'  => '<h2 class="widget__title">',
@@ -66,3 +65,37 @@ function furnishow_widgets_init() {
 	);
 }
 add_action( 'widgets_init', 'furnishow_widgets_init' );
+
+/**
+ * Show the main pages when no menu is assigned to the Primary location.
+ */
+function furnishow_default_menu() {
+	echo '<ul class="menu">';
+	foreach ( array( '', 'about-us', 'shop', 'contact' ) as $slug ) {
+		$page = $slug ? get_page_by_path( $slug ) : null;
+		if ( ! $slug || ( $page && 'publish' === $page->post_status ) ) {
+			printf( '<li><a href="%1$s">%2$s</a></li>', esc_url( $page ? get_permalink( $page ) : home_url( '/' ) ), esc_html( $page ? $page->post_title : __( 'Home', 'furnishow' ) ) );
+		}
+	}
+	echo '</ul>';
+}
+
+/**
+ * Keep blog excerpts short.
+ *
+ * @return int
+ */
+function furnishow_excerpt_length() {
+	return 25;
+}
+add_filter( 'excerpt_length', 'furnishow_excerpt_length' );
+
+/**
+ * End excerpts with an ellipsis. The cards have their own Read More link.
+ *
+ * @return string
+ */
+function furnishow_excerpt_more() {
+	return '&hellip;';
+}
+add_filter( 'excerpt_more', 'furnishow_excerpt_more' );
