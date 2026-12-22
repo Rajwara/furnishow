@@ -1,0 +1,6 @@
+/* Block editor only. Colours, fonts and spacing already come from theme.json. */
+
+img {
+	max-width: 100%;
+	height: auto;
+}

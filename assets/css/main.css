@@ -1,0 +1,325 @@
+/*
+ * Colours, fonts and spacing come from theme.json as --wp--preset--* variables.
+ *
+ * 1. Base   2. Layout   3. Header   4. Footer   5. Listings
+ * 6. Entry  7. Forms    8. Utilities
+ */
+
+/* 1. Base */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	margin: 0;
+}
+
+img,
+svg,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+img {
+	display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+	margin-block: 0 var(--wp--preset--spacing--30);
+}
+
+a {
+	color: inherit;
+}
+
+:focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 2px;
+}
+
+/* 2. Layout */
+
+.container {
+	width: 100%;
+	max-width: calc(var(--wp--style--global--wide-size) + 2 * var(--wp--preset--spacing--30));
+	margin-inline: auto;
+	padding-inline: var(--wp--preset--spacing--30);
+}
+
+.site-main {
+	flex: 1;
+	padding-block: var(--wp--preset--spacing--50);
+}
+
+.page-header {
+	margin-block-end: var(--wp--preset--spacing--40);
+}
+
+/* 3. Header */
+
+.site-header {
+	border-block-end: 1px solid var(--wp--preset--color--border);
+}
+
+.site-header__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--30);
+	padding-block: var(--wp--preset--spacing--30);
+}
+
+.site-brand {
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.menu,
+.menu ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.menu a {
+	display: block;
+	padding-block: var(--wp--preset--spacing--20);
+	text-decoration: none;
+}
+
+.menu a:hover,
+.menu .current-menu-item > a {
+	text-decoration: underline;
+}
+
+.primary-nav {
+	flex-basis: 100%;
+}
+
+.primary-nav .sub-menu {
+	padding-inline-start: var(--wp--preset--spacing--30);
+}
+
+/* The menu collapses only once main.js has run, so it still works without JavaScript. */
+.nav-toggle {
+	display: none;
+}
+
+@media (max-width: 767.98px) {
+	.has-nav-toggle .nav-toggle {
+		display: block;
+	}
+
+	.has-nav-toggle .primary-nav:not(.is-open) {
+		display: none;
+	}
+}
+
+@media (min-width: 768px) {
+	.primary-nav {
+		flex-basis: auto;
+	}
+
+	.primary-nav .menu {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--wp--preset--spacing--40);
+	}
+
+	.primary-nav li {
+		position: relative;
+	}
+
+	.primary-nav .sub-menu {
+		position: absolute;
+		z-index: 10;
+		inset-block-start: 100%;
+		inset-inline-start: 0;
+		min-width: 200px;
+		padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30);
+		border: 1px solid var(--wp--preset--color--border);
+		background: var(--wp--preset--color--background);
+		opacity: 0;
+		visibility: hidden;
+	}
+
+	/* Keep the last dropdown inside the viewport. */
+	.primary-nav .menu > li:last-child > .sub-menu {
+		inset-inline: auto 0;
+	}
+
+	.primary-nav li:hover > .sub-menu,
+	.primary-nav li:focus-within > .sub-menu {
+		opacity: 1;
+		visibility: visible;
+	}
+}
+
+/* 4. Footer */
+
+.site-footer {
+	padding-block: var(--wp--preset--spacing--40);
+	background: var(--wp--preset--color--surface);
+}
+
+.site-footer__widgets {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: var(--wp--preset--spacing--40);
+	margin-block-end: var(--wp--preset--spacing--40);
+}
+
+.site-footer__bottom {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--30);
+}
+
+.site-footer__bottom p {
+	margin: 0;
+}
+
+.site-footer__bottom .menu {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--30);
+}
+
+/* 5. Listings */
+
+.post-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+	gap: var(--wp--preset--spacing--40);
+}
+
+.card__media {
+	display: block;
+	margin-block-end: var(--wp--preset--spacing--30);
+}
+
+.card__media img {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+.card__title a {
+	text-decoration: none;
+}
+
+.card__title a:hover {
+	text-decoration: underline;
+}
+
+.pagination {
+	margin-block-start: var(--wp--preset--spacing--40);
+}
+
+.pagination .nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--30);
+}
+
+/* 6. Entry */
+
+.entry > .page-header,
+.entry__image,
+.comments {
+	max-width: var(--wp--style--global--content-size);
+	margin-inline: auto;
+}
+
+.entry__image {
+	margin-block-end: var(--wp--preset--spacing--40);
+}
+
+.entry__meta {
+	color: var(--wp--preset--color--muted);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+.comments {
+	margin-block-start: var(--wp--preset--spacing--50);
+}
+
+.comments__list,
+.comments__list .children {
+	padding-inline-start: var(--wp--preset--spacing--30);
+	list-style: none;
+}
+
+/* 7. Forms */
+
+input,
+select,
+textarea,
+button {
+	font: inherit;
+}
+
+input:not([type="checkbox"], [type="radio"], [type="submit"]),
+select,
+textarea {
+	max-width: 100%;
+	padding: var(--wp--preset--spacing--20);
+	border: 1px solid var(--wp--preset--color--muted);
+	background: var(--wp--preset--color--background);
+	color: inherit;
+}
+
+.nav-toggle,
+input[type="submit"] {
+	padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30);
+	border: 0;
+	background: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--background);
+	cursor: pointer;
+}
+
+.comment-form label:not([for="wp-comment-cookies-consent"]) {
+	display: block;
+}
+
+.comment-form textarea {
+	width: 100%;
+}
+
+/* 8. Utilities */
+
+.screen-reader-text,
+.skip-link:not(:focus) {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+.skip-link:focus {
+	position: fixed;
+	z-index: 100000;
+	inset-block-start: var(--wp--preset--spacing--20);
+	inset-inline-start: var(--wp--preset--spacing--20);
+	padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30);
+	background: var(--wp--preset--color--background);
+}
