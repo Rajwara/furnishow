@@ -87,8 +87,8 @@ function furnishow_settings_groups() {
 			'credit'           => furnishow_field( 'text', __( 'Designer name', 'furnishow' ), 'PENAXIS' ),
 			'credit_url'       => furnishow_field( 'url', __( 'Designer link', 'furnishow' ), 'https://www.penaxis.com/' ),
 		),
-		__( 'Shop and blog', 'furnishow' )    => array(
-			'shop_image'    => furnishow_field( 'image', __( 'Shop header image', 'furnishow' ), 'theme:header-shop.webp' ),
+		__( 'Shop page', 'furnishow' )        => furnishow_shop_page_fields(),
+		__( 'Products and blog', 'furnishow' ) => array(
 			'blog_image'    => furnishow_field( 'image', __( 'Blog header image', 'furnishow' ), 'theme:header-blog.webp' ),
 			'wishlist_url'  => furnishow_field( 'url', __( 'Wishlist page link', 'furnishow' ), '/wishlist/' ),
 			'enquire'       => furnishow_field( 'checkbox', __( 'Show "Enquire on WhatsApp" on products', 'furnishow' ), 1 ),

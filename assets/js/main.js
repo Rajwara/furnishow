@@ -264,28 +264,6 @@
 	} ), { rootMargin: '0px 0px -8% 0px' } );
 	all( '[data-animate]' ).forEach( ( element ) => animationObserver.observe( element ) );
 
-	/* Shop: number of columns, remembered in the browser */
-
-	const grid = document.querySelector( '[data-shop-grid]' );
-	if ( grid ) {
-		const list = document.querySelector( '.site-main--shop ul.products' );
-		const setColumns = ( columns ) => {
-			list?.style.setProperty( '--desktop-columns', columns );
-			all( 'button', grid ).forEach( ( button ) => button.setAttribute( 'aria-pressed', String( button.value === columns ) ) );
-		};
-		grid.addEventListener( 'click', ( event ) => {
-			const button = event.target.closest( 'button' );
-			if ( button ) {
-				setColumns( button.value );
-				localStorage.setItem( 'furnishowColumns', button.value );
-			}
-		} );
-		const saved = localStorage.getItem( 'furnishowColumns' );
-		if ( saved ) {
-			setColumns( saved );
-		}
-	}
-
 	/* Countdown */
 
 	all( '[data-countdown]' ).forEach( ( element ) => {

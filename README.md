@@ -25,6 +25,8 @@ Needs WordPress 6.6+, PHP 7.4+ and, for the shop, WooCommerce.
 | --- | --- |
 | Home 1-4, About, Contact, FAQs, Coming Soon | **Pages**, then open the page. Every section has its own fields, and can be moved or hidden. |
 | Phone, WhatsApp, address, social links, footer, banners, product benefits | **Furnishow** |
+| Shop page: title, text, image, best sellers, number of new arrivals | **Furnishow > Shop page** |
+| Shop filters such as size or colour | Add **Attributes** to the products. Each attribute becomes a filter |
 | Messages from the forms | **Furnishow > Enquiries** (also sent by email) |
 | 3D model and detail tabs (Dimensions, Material...) of a product | **Products**, then open the product: box **Furnishow: 3D model and detail tabs** |
 | Mega menu categories and their order | **Appearance > Menus** |
@@ -41,9 +43,10 @@ Needs WordPress 6.6+, PHP 7.4+ and, for the shop, WooCommerce.
 | `inc/page-layouts.php` | Which sections each page has, and their starting content |
 | `inc/fields.php` | Shows, cleans and saves fields |
 | `inc/sections.php` | Page templates and the edit screen |
+| `inc/shop-page.php`, `woocommerce/archive-product.php`, `template-parts/shop/` | Shop page, categories and product search |
 | `inc/product-fields.php` | 3D models and detail tabs of products |
 | `template-parts/sections/` | HTML of each section, one file per type |
-| `assets/css/` | `main.css` everywhere, `sections.css` for section pages, `shop.css` for WooCommerce |
+| `assets/css/` | `main.css` everywhere, `sections.css` for section pages, `shop.css` for WooCommerce, `shop-page.css` for the shop page |
 
 To add a section: describe its fields in `inc/section-types.php`, add `template-parts/sections/{type}.php`, and list it in `inc/page-layouts.php`.
 

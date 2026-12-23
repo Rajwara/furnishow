@@ -47,22 +47,19 @@ function furnishow_enqueue_shop_styles() {
 add_action( 'wp_enqueue_scripts', 'furnishow_enqueue_shop_styles', 20 );
 
 /*
- * Page wrapper and shop header.
+ * Page wrapper.
  */
 
 /**
- * Open the shop page wrapper, with the banner on product lists.
+ * Open the product page wrapper.
  */
 function furnishow_shop_wrapper_start() {
 	echo '<main id="main" class="site-main site-main--shop">';
-	if ( ! is_product() ) {
-		furnishow_page_banner( woocommerce_page_title( false ), furnishow_setting( 'shop_image' ) );
-	}
 	echo '<div class="container">';
 }
 
 /**
- * Close the shop page wrapper.
+ * Close the product page wrapper.
  */
 function furnishow_shop_wrapper_end() {
 	echo '</div></main>';
@@ -73,53 +70,6 @@ remove_action( 'woocommerce_after_main_content', 'woocommerce_output_content_wra
 remove_action( 'woocommerce_sidebar', 'woocommerce_get_sidebar', 10 );
 add_action( 'woocommerce_before_main_content', 'furnishow_shop_wrapper_start', 10 );
 add_action( 'woocommerce_after_main_content', 'furnishow_shop_wrapper_end', 10 );
-add_filter( 'woocommerce_show_page_title', '__return_false' );
-
-/**
- * Show the breadcrumb only on product pages. Other pages have it in the banner.
- */
-function furnishow_move_breadcrumb() {
-	if ( ! is_product() ) {
-		remove_action( 'woocommerce_before_main_content', 'woocommerce_breadcrumb', 20 );
-	}
-}
-add_action( 'wp', 'furnishow_move_breadcrumb' );
-
-/*
- * Shop toolbar.
- */
-
-/**
- * Open the toolbar with the current category and the number of products.
- */
-function furnishow_shop_toolbar_start() {
-	global $wp_query;
-
-	printf(
-		'<div class="shop-toolbar"><a class="shop-toolbar__title" href="%1$s">%2$s</a><p class="shop-toolbar__count">%3$s</p>',
-		esc_url( is_product_category() ? get_term_link( get_queried_object() ) : wc_get_page_permalink( 'shop' ) ),
-		esc_html( is_shop() && ! is_search() ? __( 'All Products', 'furnishow' ) : woocommerce_page_title( false ) ),
-		/* translators: %d: number of products. */
-		esc_html( sprintf( _n( '%d product', '%d products', $wp_query->found_posts, 'furnishow' ), $wp_query->found_posts ) )
-	);
-
-	echo '<div class="shop-toolbar__grid" data-shop-grid role="group" aria-label="' . esc_attr__( 'Products per row', 'furnishow' ) . '">';
-	foreach ( array( 6, 5, 4 ) as $columns ) {
-		printf( '<button type="button" value="%1$d" aria-pressed="%2$s" aria-label="%1$d">%3$s</button>', (int) $columns, wc_get_loop_prop( 'columns' ) === $columns ? 'true' : 'false', str_repeat( '<i></i>', $columns - 2 ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed markup.
-	}
-	echo '</div>';
-}
-
-/**
- * Close the toolbar.
- */
-function furnishow_shop_toolbar_end() {
-	echo '</div>';
-}
-
-remove_action( 'woocommerce_before_shop_loop', 'woocommerce_result_count', 20 );
-add_action( 'woocommerce_before_shop_loop', 'furnishow_shop_toolbar_start', 20 );
-add_action( 'woocommerce_before_shop_loop', 'furnishow_shop_toolbar_end', 40 );
 
 /*
  * Product cards.
