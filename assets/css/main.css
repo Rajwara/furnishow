@@ -635,6 +635,17 @@ button {
 	}
 }
 
+/* Small desktops: keep the menu on one line, clear of the logo */
+@media (min-width: 1024px) and (max-width: 1279px) {
+	.primary-nav .menu {
+		gap: 22px;
+	}
+
+	.primary-nav .menu > li > a {
+		white-space: nowrap;
+	}
+}
+
 /* 6. Panels: search and cart */
 
 .panel {

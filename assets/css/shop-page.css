@@ -36,7 +36,7 @@
 .shop-fw :is(h1, h2) {
 	font-family: var(--fw-display);
 	font-weight: 500;
-	overflow-wrap: anywhere;
+	overflow-wrap: break-word;
 }
 
 .shop-fw .eyebrow {
@@ -67,6 +67,7 @@
 	justify-content: center;
 	gap: 12px;
 	padding: 56px 48px 56px max(24px, calc((100vw - 1152px) / 2));
+	container-type: inline-size;
 }
 
 .cat-hero .crumb {
@@ -89,8 +90,9 @@
 
 .cat-hero h1 {
 	margin: 0;
-	font-size: clamp(56px, 7vw, 112px);
-	line-height: 0.95;
+	/* Follows the width of its own column, so that long words such as "Contemporary" stay whole. */
+	font-size: clamp(34px, 13cqi, 76px);
+	line-height: 1.05;
 }
 
 .cat-hero-text {
@@ -1128,8 +1130,8 @@
 
 .qv-info h2 {
 	margin: 8px 0 6px;
-	font-size: 40px;
-	line-height: 1;
+	font-size: clamp(28px, 4vw, 36px);
+	line-height: 1.1;
 }
 
 .qv-price {

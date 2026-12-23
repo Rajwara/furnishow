@@ -800,3 +800,11 @@ ul.products li.product :is(.wcboost-wishlist-button, .wcboost-products-compare-b
 		gap: 28px;
 	}
 }
+
+/* Small phones: long names such as "Contemporary" must fit half the screen */
+@media (max-width: 359px) {
+	.woocommerce ul.products li.product .woocommerce-loop-product__title,
+	ul.products li.product .woocommerce-loop-product__title {
+		font-size: 15px !important;
+	}
+}
