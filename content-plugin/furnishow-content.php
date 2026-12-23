@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Furnishow Content
  * Description: Fills a new site with the Furnishow products, 3D models, pictures, videos, blog posts, pages and menu. Go to Tools > Furnishow Content. Delete this plugin afterwards.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.6
  * Requires PHP: 7.4
  * License: GPL-2.0-or-later
@@ -90,6 +90,8 @@ function furnishow_content_screen() {
 			<progress id="fsc-progress" value="0" max="<?php echo count( furnishow_content_steps( $data ) ); ?>" style="width:100%;max-width:600px" hidden></progress>
 			<p id="fsc-status" role="status"></p>
 			<script>
+				// Kept between clicks, so that the button continues where it stopped.
+				let step = 0;
 				document.getElementById( 'fsc-start' ).addEventListener( 'click', async ( event ) => {
 					const button = event.target;
 					const bar = document.getElementById( 'fsc-progress' );
@@ -97,19 +99,28 @@ function furnishow_content_screen() {
 					button.disabled = true;
 					bar.hidden = false;
 					status.textContent = 'Working. Keep this page open.';
-					for ( let step = 0; step < bar.max; step++ ) {
+					for ( ; step < bar.max; step++ ) {
 						let result;
-						// A busy server may fail once, so try each step three times.
-						for ( let attempt = 0; attempt < 3 && ! result?.success; attempt++ ) {
+						let problem = '';
+						// A local server may drop out for a moment, so try again after 2, 4, 6 and 8 seconds.
+						for ( let attempt = 0; attempt < 5 && ! result?.success; attempt++ ) {
+							if ( attempt ) {
+								status.textContent = 'Step ' + ( step + 1 ) + ' failed (' + problem + '). Trying again...';
+								await new Promise( ( resolve ) => setTimeout( resolve, attempt * 2000 ) );
+							}
+							problem = 'no connection to the server';
 							try {
 								const body = new URLSearchParams( { action: 'furnishow_content', step, _ajax_nonce: <?php echo wp_json_encode( wp_create_nonce( 'furnishow_content' ) ); ?> } );
-								result = await ( await fetch( ajaxurl, { method: 'POST', body } ) ).json();
+								const response = await fetch( ajaxurl, { method: 'POST', body } );
+								problem = 'server error ' + response.status;
+								result = await response.json();
+								problem = result?.data || problem;
 							} catch ( error ) {
 								result = null;
 							}
 						}
 						if ( ! result?.success ) {
-							status.textContent = 'Stopped: ' + ( result?.data || 'the server did not answer.' ) + ' Press the button to continue.';
+							status.textContent = 'Stopped at step ' + ( step + 1 ) + ': ' + problem + '. Press the button to continue.';
 							button.disabled = false;
 							return;
 						}
@@ -204,11 +215,17 @@ function furnishow_content_find( $slug, $type ) {
  * @return string|WP_Error
  */
 function furnishow_content_add_media( $path ) {
-	if ( furnishow_content_media_id( $path ) ) {
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+
+	$id = furnishow_content_media_id( $path );
+	if ( $id ) {
+		// Finish the picture sizes if an earlier run was cut off.
+		if ( wp_attachment_is_image( $id ) ) {
+			wp_update_image_subsizes( $id );
+		}
 		return 'Kept ' . basename( $path );
 	}
 
-	require_once ABSPATH . 'wp-admin/includes/image.php';
 	require_once ABSPATH . 'wp-admin/includes/media.php';
 
 	$target = wp_get_upload_dir()['basedir'] . '/' . $path;
